@@ -167,8 +167,8 @@
   "ナイトユニゾン_Runto買取": 100000,
   "スカイレジェンド_Runto買取": 120000,
   "20th Anniversary_Runto買取": 2000000,
-  "サン＆ムーン_Runto買取": 680000,
-  "THE BEST OF XY_Runto買取": 880000,
+  "サン＆ムーン_Runto買取": 750000,
+  "THE BEST OF XY_Runto買取": 980000,
   "ストームエメラルダ_買取エノキング": 4200,
   "アビスアイ_買取エノキング": 9200,
   "ニンジャスピナー_買取エノキング": 11000,
@@ -731,7 +731,7 @@
   "VSTARユニバース_買取ソムリエ": 26000,
   "30th CELEBRATION プレミアムデッキセット_買取１丁目": 8500,
   "30th CELEBRATION FUTURISTIC BOX_買取１丁目": 36000,
-  "30th CELEBRATION FUTURISTIC BOX_モバイル一番": 45000,
+  "30th CELEBRATION FUTURISTIC BOX_モバイル一番": 37000,
   "ポケモンGO_モバイル一番": 11500,
   "30th CELEBRATION プレミアムデッキセット_モバイル一番": 10000,
   "30th CELEBRATION FUTURISTIC BOX_トレカバンク": 53500,
@@ -864,5 +864,6 @@
   "ウルトラサン_買取BASE": 60000,
   "ロストアビス_トレカバンク": 47000,
   "ウルトラフォース_買取BASE": 90000,
-  "30th CELEBRATION_買取BASE": 14800
+  "30th CELEBRATION_買取BASE": 14800,
+  "ひかる伝説_Runto買取": 800000
 }
