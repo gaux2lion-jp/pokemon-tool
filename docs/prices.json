@@ -1,15 +1,15 @@
 {
   "version": 2,
   "price_policy": "current_run_only",
-  "checked_at": "2026-12-01T12:01:04.655042+09:00",
-  "updated_at": "2026-12-01T12:01:04.655042+09:00",
+  "checked_at": "2026-12-01T13:01:02.549223+09:00",
+  "updated_at": "2026-12-01T13:01:02.549223+09:00",
   "category": "pokemon",
   "sites": {
     "買取エノキング": {
       "status": "error",
       "message": "店舗の価格取得に失敗しました",
       "count": 0,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 0,
       "cached_count": 0
     },
@@ -17,7 +17,7 @@
       "status": "error",
       "message": "店舗の価格取得に失敗しました",
       "count": 0,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 0,
       "cached_count": 90,
       "last_success_at": "2026-11-07T18:00:57.773132+09:00"
@@ -26,97 +26,97 @@
       "status": "ok",
       "message": "",
       "count": 36,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 36,
       "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
-    },
-    "モバイル一番": {
-      "status": "ok",
-      "message": "",
-      "count": 19,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
-      "current_count": 19,
-      "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
-    },
-    "トレカバンク": {
-      "status": "ok",
-      "message": "",
-      "count": 8,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
-      "current_count": 8,
-      "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
     },
     "買取BASE": {
       "status": "ok",
       "message": "",
       "count": 75,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 75,
       "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
     },
     "トレカマサイ": {
       "status": "ok",
       "message": "",
-      "count": 56,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
-      "current_count": 56,
+      "count": 54,
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
+      "current_count": 54,
       "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
     },
-    "シンソク": {
+    "トレカバンク": {
       "status": "ok",
       "message": "",
-      "count": 99,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
-      "current_count": 99,
+      "count": 8,
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
+      "current_count": 8,
       "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
+    },
+    "モバイル一番": {
+      "status": "ok",
+      "message": "",
+      "count": 19,
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
+      "current_count": 19,
+      "cached_count": 0,
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
     },
     "トレカラウンジ": {
       "status": "ok",
       "message": "",
       "count": 110,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 110,
       "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
+    },
+    "シンソク": {
+      "status": "ok",
+      "message": "",
+      "count": 99,
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
+      "current_count": 99,
+      "cached_count": 0,
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
     },
     "Runto買取": {
       "status": "partial",
       "message": "一部ページの取得に失敗しました",
-      "count": 71,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
-      "current_count": 71,
-      "cached_count": 3,
-      "last_success_at": "2026-10-14T23:08:26.827792+09:00"
-    },
-    "買取ルデヤ": {
-      "status": "ok",
-      "message": "",
-      "count": 40,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
-      "current_count": 40,
+      "count": 74,
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
+      "current_count": 74,
       "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
+      "last_success_at": "2026-10-14T23:08:26.827792+09:00"
     },
     "買取ソムリエ": {
       "status": "ok",
       "message": "",
       "count": 2,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 2,
       "cached_count": 0,
-      "last_success_at": "2026-12-01T12:01:04.655042+09:00"
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
+    },
+    "買取ルデヤ": {
+      "status": "ok",
+      "message": "",
+      "count": 40,
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
+      "current_count": 40,
+      "cached_count": 0,
+      "last_success_at": "2026-12-01T13:01:02.549223+09:00"
     },
     "買取EXPO": {
       "status": "error",
       "message": "X API取得失敗",
       "count": 0,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 0,
       "cached_count": 0
     },
@@ -124,20 +124,30 @@
       "status": "error",
       "message": "X API取得失敗",
       "count": 0,
-      "checked_at": "2026-12-01T12:01:04.655042+09:00",
+      "checked_at": "2026-12-01T13:01:02.549223+09:00",
       "current_count": 0,
       "cached_count": 0
     }
   },
   "results": [
     {
+      "product_name": "30th CELEBRATION",
+      "site": "買取１丁目",
+      "price": 14700,
+      "jan_code": "4521329462424",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14700
+    },
+    {
       "product_name": "ストームエメラルダ",
       "site": "買取１丁目",
-      "price": 6000,
+      "price": 5800,
       "jan_code": "4521329462233",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -147,17 +157,17 @@
       "jan_code": "4521329462127",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
       "product_name": "ニンジャスピナー",
       "site": "買取１丁目",
-      "price": 6500,
+      "price": 6300,
       "jan_code": "4521329432786",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
@@ -167,8 +177,18 @@
       "jan_code": "4521329432274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
+    },
+    {
+      "product_name": "MEGAドリームex",
+      "site": "買取１丁目",
+      "price": 9000,
+      "jan_code": "4521329431932",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
     },
     {
       "product_name": "インフェルノX",
@@ -177,7 +197,7 @@
       "jan_code": "4521329431529",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 12500
     },
     {
@@ -187,7 +207,7 @@
       "jan_code": "4521329431161",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -197,7 +217,7 @@
       "jan_code": "4521329431185",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -207,7 +227,7 @@
       "jan_code": "4521329427768",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18000
     },
     {
@@ -217,7 +237,7 @@
       "jan_code": "4521329427782",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
@@ -227,7 +247,7 @@
       "jan_code": "4521329374659",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18500
     },
     {
@@ -237,7 +257,7 @@
       "jan_code": "4521329374758",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15500
     },
     {
@@ -247,7 +267,7 @@
       "jan_code": "4521329362649",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9200
     },
     {
@@ -257,7 +277,7 @@
       "jan_code": "4521329362342",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14500
     },
     {
@@ -267,7 +287,7 @@
       "jan_code": "4521329361505",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 26000
     },
     {
@@ -277,57 +297,57 @@
       "jan_code": "4521329361352",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14000
     },
     {
       "product_name": "ステラミラクル",
       "site": "買取１丁目",
-      "price": 10500,
+      "price": 9500,
       "jan_code": "4521329361000",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
       "product_name": "ナイトワンダラー",
       "site": "買取１丁目",
-      "price": 10500,
+      "price": 9500,
       "jan_code": "4521329362496",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
       "product_name": "変幻の仮面",
       "site": "買取１丁目",
-      "price": 10500,
+      "price": 9500,
       "jan_code": "4521329362526",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
       "product_name": "クリムゾンヘイズ",
       "site": "買取１丁目",
-      "price": 11000,
+      "price": 10000,
       "jan_code": "4521329361239",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 11000
     },
     {
       "product_name": "ワイルドフォース",
       "site": "買取１丁目",
-      "price": 10500,
+      "price": 10000,
       "jan_code": "4521329394831",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
@@ -337,7 +357,7 @@
       "jan_code": "4521329394848",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10200
     },
     {
@@ -347,7 +367,7 @@
       "jan_code": "4521329394824",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14000
     },
     {
@@ -357,7 +377,7 @@
       "jan_code": "4521329394732",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
@@ -367,7 +387,7 @@
       "jan_code": "4521329394756",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8800
     },
     {
@@ -377,7 +397,7 @@
       "jan_code": "4521329391397",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13000
     },
     {
@@ -387,7 +407,7 @@
       "jan_code": "4521329346014",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16500
     },
     {
@@ -397,7 +417,7 @@
       "jan_code": "4521329346038",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
@@ -407,7 +427,7 @@
       "jan_code": "4521329346182",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
@@ -417,7 +437,7 @@
       "jan_code": "4521329346229",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -427,7 +447,7 @@
       "jan_code": "4521329346274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16000
     },
     {
@@ -437,7 +457,7 @@
       "jan_code": "4521329373539",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
@@ -447,7 +467,7 @@
       "jan_code": "4521329373515",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 12500
     },
     {
@@ -457,7 +477,7 @@
       "jan_code": "4521329373362",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 24000
     },
     {
@@ -467,298 +487,8 @@
       "jan_code": "4521329463872",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 36000
-    },
-    {
-      "product_name": "30th CELEBRATION",
-      "site": "買取１丁目",
-      "price": 14700,
-      "jan_code": "4521329462424",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14700
-    },
-    {
-      "product_name": "MEGAドリームex",
-      "site": "買取１丁目",
-      "price": 9000,
-      "jan_code": "4521329431932",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
-    },
-    {
-      "product_name": "30th CELEBRATION",
-      "site": "モバイル一番",
-      "price": 15000,
-      "jan_code": "4521329462424",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 15000
-    },
-    {
-      "product_name": "30th CELEBRATION プレミアムデッキセット",
-      "site": "モバイル一番",
-      "price": 9000,
-      "jan_code": "4521329462189",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
-    },
-    {
-      "product_name": "30th CELEBRATION FUTURISTIC BOX",
-      "site": "モバイル一番",
-      "price": 37000,
-      "jan_code": "4521329463872",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 37000
-    },
-    {
-      "product_name": "アビスアイ",
-      "site": "モバイル一番",
-      "price": 6500,
-      "jan_code": "4521329462127",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6500
-    },
-    {
-      "product_name": "ニンジャスピナー",
-      "site": "モバイル一番",
-      "price": 6500,
-      "jan_code": "4521329432786",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6500
-    },
-    {
-      "product_name": "ムニキスゼロ",
-      "site": "モバイル一番",
-      "price": 6500,
-      "jan_code": "4521329432274",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6500
-    },
-    {
-      "product_name": "MEGAドリームex",
-      "site": "モバイル一番",
-      "price": 9500,
-      "jan_code": "4521329431932",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9500
-    },
-    {
-      "product_name": "ポケモンGO",
-      "site": "モバイル一番",
-      "price": 11500,
-      "jan_code": "4521329364582",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 11500
-    },
-    {
-      "product_name": "スペシャルBOXポケモンセンターフクオカ",
-      "site": "モバイル一番",
-      "price": 6500,
-      "jan_code": "4521329431536",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8000
-    },
-    {
-      "product_name": "スペシャルBOXポケモンセンターヒロシマ",
-      "site": "モバイル一番",
-      "price": 9500,
-      "jan_code": "4521329427669",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9500
-    },
-    {
-      "product_name": "スペシャルBOXポケモンセンタートウホク",
-      "site": "モバイル一番",
-      "price": 8000,
-      "jan_code": "4521329431277",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "メガブレイブ",
-      "site": "モバイル一番",
-      "price": 7000,
-      "jan_code": "4521329431161",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 7000
-    },
-    {
-      "product_name": "メガシンフォニア",
-      "site": "モバイル一番",
-      "price": 6500,
-      "jan_code": "4521329431185",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6500
-    },
-    {
-      "product_name": "ブラックボルト",
-      "site": "モバイル一番",
-      "price": 20000,
-      "jan_code": "4521329427768",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 20000
-    },
-    {
-      "product_name": "トリプレットビート",
-      "site": "モバイル一番",
-      "price": 17000,
-      "jan_code": "4521329346274",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 17000
-    },
-    {
-      "product_name": "ポケモンカード151",
-      "site": "モバイル一番",
-      "price": 43300,
-      "jan_code": "4521329346038",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 43300
-    },
-    {
-      "product_name": "シャイニートレジャーex",
-      "site": "モバイル一番",
-      "price": 15000,
-      "jan_code": "4521329394824",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 15000
-    },
-    {
-      "product_name": "クリムゾンヘイズ",
-      "site": "モバイル一番",
-      "price": 12200,
-      "jan_code": "4521329361239",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 12200
-    },
-    {
-      "product_name": "楽園ドラゴーナ",
-      "site": "モバイル一番",
-      "price": 15000,
-      "jan_code": "4521329361352",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 15000
-    },
-    {
-      "product_name": "イーブイヒーローズ",
-      "site": "トレカバンク",
-      "price": 120000,
-      "jan_code": "4521329306513",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 120000
-    },
-    {
-      "product_name": "フュージョンアーツ",
-      "site": "トレカバンク",
-      "price": 52000,
-      "jan_code": "4521329322629",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 52000
-    },
-    {
-      "product_name": "フルメタルウォール",
-      "site": "トレカバンク",
-      "price": 42000,
-      "jan_code": "4521329246109",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 42000
-    },
-    {
-      "product_name": "ダークファンタズマ",
-      "site": "トレカバンク",
-      "price": 19500,
-      "jan_code": "4521329365862",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 19500
-    },
-    {
-      "product_name": "スペースジャグラー",
-      "site": "トレカバンク",
-      "price": 14500,
-      "jan_code": "4521329364605",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 15000
-    },
-    {
-      "product_name": "スカーレットex",
-      "site": "トレカバンク",
-      "price": 13000,
-      "jan_code": "4521329373515",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 13000
-    },
-    {
-      "product_name": "バイオレットex",
-      "site": "トレカバンク",
-      "price": 9100,
-      "jan_code": "4521329373539",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9100
-    },
-    {
-      "product_name": "未来の一閃",
-      "site": "トレカバンク",
-      "price": 9000,
-      "jan_code": "4521329394756",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
     },
     {
       "product_name": "30th CELEBRATION",
@@ -767,8 +497,8 @@
       "jan_code": "4521329462424",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14800
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 15700
     },
     {
       "product_name": "ストームエメラルダ",
@@ -777,7 +507,7 @@
       "jan_code": "4521329462233",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 5800
     },
     {
@@ -787,7 +517,7 @@
       "jan_code": "4521329462127",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -797,7 +527,7 @@
       "jan_code": "4521329432786",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
@@ -807,7 +537,7 @@
       "jan_code": "4521329432274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
@@ -817,7 +547,7 @@
       "jan_code": "4521329431932",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
@@ -827,7 +557,7 @@
       "jan_code": "4521329431529",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13500
     },
     {
@@ -837,7 +567,7 @@
       "jan_code": "4521329431161",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -847,7 +577,7 @@
       "jan_code": "4521329431185",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 5800
     },
     {
@@ -857,7 +587,7 @@
       "jan_code": "4521329427768",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 20800
     },
     {
@@ -867,7 +597,7 @@
       "jan_code": "4521329427782",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19500
     },
     {
@@ -877,7 +607,7 @@
       "jan_code": "4521329427300",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 22000
     },
     {
@@ -887,7 +617,7 @@
       "jan_code": "4521329427324",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18000
     },
     {
@@ -897,7 +627,7 @@
       "jan_code": "4521329374659",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19300
     },
     {
@@ -907,7 +637,7 @@
       "jan_code": "4521329374758",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16800
     },
     {
@@ -917,7 +647,7 @@
       "jan_code": "4521329362649",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8500
     },
     {
@@ -927,7 +657,7 @@
       "jan_code": "4521329362342",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14700
     },
     {
@@ -937,7 +667,7 @@
       "jan_code": "4521329361505",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 25000
     },
     {
@@ -947,7 +677,7 @@
       "jan_code": "4521329361352",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14800
     },
     {
@@ -957,7 +687,7 @@
       "jan_code": "4521329361000",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10300
     },
     {
@@ -967,7 +697,7 @@
       "jan_code": "4521329362496",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10300
     },
     {
@@ -977,7 +707,7 @@
       "jan_code": "4521329362526",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -987,7 +717,7 @@
       "jan_code": "4521329361239",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10800
     },
     {
@@ -997,7 +727,7 @@
       "jan_code": "4521329394831",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -1007,7 +737,7 @@
       "jan_code": "4521329394848",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9800
     },
     {
@@ -1017,7 +747,7 @@
       "jan_code": "4521329394824",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14000
     },
     {
@@ -1027,7 +757,7 @@
       "jan_code": "4521329394732",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
@@ -1037,7 +767,7 @@
       "jan_code": "4521329394756",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8500
     },
     {
@@ -1047,8 +777,8 @@
       "jan_code": "4521329391397",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 13800
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 13500
     },
     {
       "product_name": "黒炎の支配者",
@@ -1057,7 +787,7 @@
       "jan_code": "4521329346014",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17300
     },
     {
@@ -1067,7 +797,7 @@
       "jan_code": "4521329346038",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 43500
     },
     {
@@ -1077,8 +807,8 @@
       "jan_code": "4521329346182",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9500
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
     },
     {
       "product_name": "スノーハザード",
@@ -1087,8 +817,8 @@
       "jan_code": "4521329346229",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9800
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
     },
     {
       "product_name": "トリプレットビート",
@@ -1097,7 +827,7 @@
       "jan_code": "4521329346274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16000
     },
     {
@@ -1107,7 +837,7 @@
       "jan_code": "4521329373515",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 12500
     },
     {
@@ -1117,7 +847,7 @@
       "jan_code": "4521329373539",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8600
     },
     {
@@ -1127,7 +857,7 @@
       "jan_code": "4521329373362",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 25800
     },
     {
@@ -1137,7 +867,7 @@
       "jan_code": "4521329373126",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
@@ -1147,7 +877,7 @@
       "jan_code": "4521329365480",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
@@ -1157,7 +887,7 @@
       "jan_code": "4521329365824",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 43000
     },
     {
@@ -1167,7 +897,7 @@
       "jan_code": "4521329364582",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18500
     },
     {
@@ -1177,7 +907,7 @@
       "jan_code": "4521329365862",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18500
     },
     {
@@ -1187,7 +917,7 @@
       "jan_code": "4521329364605",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14000
     },
     {
@@ -1197,7 +927,7 @@
       "jan_code": "4521329364704",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
@@ -1207,7 +937,7 @@
       "jan_code": "4521329323244",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 12300
     },
     {
@@ -1217,7 +947,7 @@
       "jan_code": "4521329323077",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 20000
     },
     {
@@ -1227,7 +957,7 @@
       "jan_code": "4521329322698",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 27000
     },
     {
@@ -1237,7 +967,7 @@
       "jan_code": "4521329322568",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 45000
     },
     {
@@ -1247,7 +977,7 @@
       "jan_code": "4521329322629",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 50000
     },
     {
@@ -1257,7 +987,7 @@
       "jan_code": "4521329322384",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 200000
     },
     {
@@ -1267,7 +997,7 @@
       "jan_code": "4521329306513",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 117000
     },
     {
@@ -1277,7 +1007,7 @@
       "jan_code": "4521329306452",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
@@ -1287,7 +1017,7 @@
       "jan_code": "4521329306438",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16500
     },
     {
@@ -1297,7 +1027,7 @@
       "jan_code": "4521329306162",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
@@ -1307,7 +1037,7 @@
       "jan_code": "4521329306148",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 36000
     },
     {
@@ -1317,7 +1047,7 @@
       "jan_code": "4521329305981",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19500
     },
     {
@@ -1327,7 +1057,7 @@
       "jan_code": "4521329290133",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 45000
     },
     {
@@ -1337,7 +1067,7 @@
       "jan_code": "4521329284026",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 34000
     },
     {
@@ -1347,7 +1077,7 @@
       "jan_code": "4521329283999",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 37000
     },
     {
@@ -1357,7 +1087,7 @@
       "jan_code": "4521329283913",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 85000
     },
     {
@@ -1367,7 +1097,7 @@
       "jan_code": "4521329266763",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 46000
     },
     {
@@ -1377,7 +1107,7 @@
       "jan_code": "4521329266749",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 25000
     },
     {
@@ -1387,7 +1117,7 @@
       "jan_code": "4521329266558",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 175000
     },
     {
@@ -1397,7 +1127,7 @@
       "jan_code": "4521329266107",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 103000
     },
     {
@@ -1407,7 +1137,7 @@
       "jan_code": "4521329246956",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 110000
     },
     {
@@ -1417,7 +1147,7 @@
       "jan_code": "4521329246703",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 82000
     },
     {
@@ -1427,7 +1157,7 @@
       "jan_code": "4521329246468",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 95000
     },
     {
@@ -1437,7 +1167,7 @@
       "jan_code": "4521329246109",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 35000
     },
     {
@@ -1447,7 +1177,7 @@
       "jan_code": "4521329246086",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 90000
     },
     {
@@ -1457,7 +1187,7 @@
       "jan_code": "4521329246048",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 420000
     },
     {
@@ -1467,7 +1197,7 @@
       "jan_code": "4521329226507",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 48000
     },
     {
@@ -1477,7 +1207,7 @@
       "jan_code": "4521329226521",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 60000
     },
     {
@@ -1487,7 +1217,7 @@
       "jan_code": "4521329226156",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 58000
     },
     {
@@ -1497,7 +1227,7 @@
       "jan_code": "4521329191867",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 90000
     },
     {
@@ -1507,7 +1237,7 @@
       "jan_code": "4521329191775",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 60000
     },
     {
@@ -1517,7 +1247,7 @@
       "jan_code": "4521329266749",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 11000
     },
     {
@@ -1527,8 +1257,8 @@
       "jan_code": "4521329462424",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 15400
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 16000
     },
     {
       "product_name": "ストームエメラルダ",
@@ -1537,8 +1267,8 @@
       "jan_code": "4521329462233",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6200
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
     },
     {
       "product_name": "アビスアイ",
@@ -1547,7 +1277,7 @@
       "jan_code": "4521329462127",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
@@ -1557,37 +1287,37 @@
       "jan_code": "4521329432786",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 7000
     },
     {
       "product_name": "ムニキスゼロ",
       "site": "トレカマサイ",
-      "price": 7000,
+      "price": 6500,
       "jan_code": "4521329432274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 7000
     },
     {
       "product_name": "MEGAドリームex",
       "site": "トレカマサイ",
-      "price": 10300,
+      "price": 10000,
       "jan_code": "4521329431932",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10300
     },
     {
       "product_name": "インフェルノX",
       "site": "トレカマサイ",
-      "price": 14000,
+      "price": 15000,
       "jan_code": "4521329431529",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14000
     },
     {
@@ -1597,17 +1327,17 @@
       "jan_code": "4521329431185",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
       "product_name": "メガブレイブ",
       "site": "トレカマサイ",
-      "price": 6000,
+      "price": 6200,
       "jan_code": "4521329431161",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -1617,7 +1347,7 @@
       "jan_code": "4521329427768",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 21000
     },
     {
@@ -1627,27 +1357,27 @@
       "jan_code": "4521329427782",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
       "product_name": "ロケット団の栄光",
       "site": "トレカマサイ",
-      "price": 19500,
+      "price": 19000,
       "jan_code": "4521329374659",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19500
     },
     {
       "product_name": "熱風のアリーナ",
       "site": "トレカマサイ",
-      "price": 17000,
+      "price": 16600,
       "jan_code": "4521329374758",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
@@ -1657,17 +1387,17 @@
       "jan_code": "4521329362649",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
       "product_name": "テラスタルフェスex",
       "site": "トレカマサイ",
-      "price": 15000,
+      "price": 15500,
       "jan_code": "4521329362342",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15000
     },
     {
@@ -1677,7 +1407,7 @@
       "jan_code": "4521329361505",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 24900
     },
     {
@@ -1687,27 +1417,27 @@
       "jan_code": "4521329361352",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15000
     },
     {
       "product_name": "ステラミラクル",
       "site": "トレカマサイ",
-      "price": 10500,
+      "price": 10300,
       "jan_code": "4521329361000",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
       "product_name": "ナイトワンダラー",
       "site": "トレカマサイ",
-      "price": 10500,
+      "price": 10300,
       "jan_code": "4521329362496",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
@@ -1717,7 +1447,7 @@
       "jan_code": "4521329362526",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
@@ -1727,37 +1457,37 @@
       "jan_code": "4521329361239",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 11000
     },
     {
       "product_name": "サイバージャッジ",
       "site": "トレカマサイ",
-      "price": 10000,
+      "price": 9500,
       "jan_code": "4521329394848",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
       "product_name": "ワイルドフォース",
       "site": "トレカマサイ",
-      "price": 10500,
+      "price": 11000,
       "jan_code": "4521329394831",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
       "product_name": "シャイニートレジャーex",
       "site": "トレカマサイ",
-      "price": 14600,
+      "price": 14500,
       "jan_code": "4521329394824",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14600
     },
     {
@@ -1767,47 +1497,47 @@
       "jan_code": "4521329394732",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
       "product_name": "未来の一閃",
       "site": "トレカマサイ",
-      "price": 8900,
+      "price": 8500,
       "jan_code": "4521329394756",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8900
     },
     {
       "product_name": "レイジングサーフ",
       "site": "トレカマサイ",
-      "price": 13500,
+      "price": 13900,
       "jan_code": "4521329391397",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13500
     },
     {
       "product_name": "黒炎の支配者",
       "site": "トレカマサイ",
-      "price": 17000,
+      "price": 17500,
       "jan_code": "4521329346014",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
       "product_name": "ポケモンカード151",
       "site": "トレカマサイ",
-      "price": 43500,
+      "price": 43000,
       "jan_code": "4521329346038",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 43500
     },
     {
@@ -1817,17 +1547,17 @@
       "jan_code": "4521329346182",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
       "product_name": "スノーハザード",
       "site": "トレカマサイ",
-      "price": 9500,
+      "price": 10000,
       "jan_code": "4521329346229",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
@@ -1837,17 +1567,17 @@
       "jan_code": "4521329346274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16000
     },
     {
       "product_name": "スカーレットex",
       "site": "トレカマサイ",
-      "price": 12000,
+      "price": 12500,
       "jan_code": "4521329373515",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 12000
     },
     {
@@ -1857,17 +1587,17 @@
       "jan_code": "4521329373539",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
       "product_name": "VSTARユニバース",
       "site": "トレカマサイ",
-      "price": 25900,
+      "price": 25400,
       "jan_code": "4521329373362",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 25900
     },
     {
@@ -1877,7 +1607,7 @@
       "jan_code": "4521329373126",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
@@ -1887,18 +1617,8 @@
       "jan_code": "4521329365480",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
-    },
-    {
-      "product_name": "ロストアビス",
-      "site": "トレカマサイ",
-      "price": 42500,
-      "jan_code": "4521329365824",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 42500
     },
     {
       "product_name": "ポケモンGO",
@@ -1907,7 +1627,7 @@
       "jan_code": "4521329364582",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19500
     },
     {
@@ -1917,17 +1637,17 @@
       "jan_code": "4521329365862",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
       "product_name": "VMAXクライマックス",
       "site": "トレカマサイ",
-      "price": 29000,
+      "price": 28400,
       "jan_code": "4521329322698",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 29000
     },
     {
@@ -1937,27 +1657,27 @@
       "jan_code": "4521329306513",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 117000
     },
     {
       "product_name": "タッグオールスターズ",
       "site": "トレカマサイ",
-      "price": 181000,
+      "price": 177000,
       "jan_code": "4521329266558",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 181000
     },
     {
       "product_name": "ドリームリーグ",
       "site": "トレカマサイ",
-      "price": 152000,
+      "price": 147000,
       "jan_code": "4521329266183",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 152000
     },
     {
@@ -1967,7 +1687,7 @@
       "jan_code": "4521329266107",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 116000
     },
     {
@@ -1977,7 +1697,7 @@
       "jan_code": "4521329246970",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 179000
     },
     {
@@ -1987,67 +1707,67 @@
       "jan_code": "4521329246956",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 113000
     },
     {
       "product_name": "ジージーエンド",
       "site": "トレカマサイ",
-      "price": 87000,
+      "price": 85000,
       "jan_code": "4521329246703",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 87000
     },
     {
       "product_name": "ダブルブレイズ",
       "site": "トレカマサイ",
-      "price": 110000,
+      "price": 105000,
       "jan_code": "4521329246468",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 110000
     },
     {
       "product_name": "フルメタルウォール",
       "site": "トレカマサイ",
-      "price": 42000,
+      "price": 41000,
       "jan_code": "4521329246109",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 42000
     },
     {
       "product_name": "ナイトユニゾン",
       "site": "トレカマサイ",
-      "price": 92000,
+      "price": 91000,
       "jan_code": "4521329246086",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 92000
     },
     {
       "product_name": "タッグボルト",
       "site": "トレカマサイ",
-      "price": 429000,
+      "price": 424000,
       "jan_code": "4521329246048",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 429000
     },
     {
       "product_name": "ウルトラシャイニー",
       "site": "トレカマサイ",
-      "price": 175000,
+      "price": 162000,
       "jan_code": "4521329226972",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 175000
     },
     {
@@ -2057,1008 +1777,278 @@
       "jan_code": "4521329463872",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 39000
     },
     {
-      "product_name": "30th CELEBRATION プレミアムデッキセット",
-      "site": "トレカマサイ",
-      "price": 9000,
-      "jan_code": "4521329462189",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
-    },
-    {
-      "product_name": "GXバトルブースト",
-      "site": "シンソク",
-      "price": 1200000,
-      "jan_code": "4521329224992",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 1200000
-    },
-    {
-      "product_name": "THE BEST OF XY",
-      "site": "シンソク",
-      "price": 850000,
-      "jan_code": "4521329190990",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 850000
-    },
-    {
-      "product_name": "ひかる伝説",
-      "site": "シンソク",
-      "price": 750000,
-      "jan_code": "4521329191393",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 750000
-    },
-    {
-      "product_name": "闘う虹を見たか",
-      "site": "シンソク",
-      "price": 590000,
-      "jan_code": "4521329191324",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 590000
-    },
-    {
-      "product_name": "新たなる試練の向こう",
-      "site": "シンソク",
-      "price": 580000,
-      "jan_code": "4521329190976",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 580000
-    },
-    {
-      "product_name": "タッグボルト",
-      "site": "シンソク",
-      "price": 420000,
-      "jan_code": "4521329246048",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 420000
-    },
-    {
-      "product_name": "裂空のカリスマ",
-      "site": "シンソク",
-      "price": 360000,
-      "jan_code": "4521329226262",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 360000
-    },
-    {
-      "product_name": "超次元の暴獣",
-      "site": "シンソク",
-      "price": 260000,
-      "jan_code": "4521329191713",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 260000
-    },
-    {
-      "product_name": "アローラの月光",
-      "site": "シンソク",
-      "price": 240000,
-      "jan_code": "4521329190945",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 240000
-    },
-    {
-      "product_name": "キミを待つ島々",
-      "site": "シンソク",
-      "price": 230000,
-      "jan_code": "4521329190938",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 230000
-    },
-    {
-      "product_name": "光を喰らう闇",
-      "site": "シンソク",
-      "price": 220000,
-      "jan_code": "4521329191355",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 220000
-    },
-    {
-      "product_name": "蒼空ストリーム",
-      "site": "シンソク",
-      "price": 211000,
-      "jan_code": "4521329322384",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 211000
-    },
-    {
-      "product_name": "覚醒の勇者",
-      "site": "シンソク",
-      "price": 190000,
-      "jan_code": "4521329191690",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 190000
-    },
-    {
-      "product_name": "ウルトラシャイニー",
-      "site": "シンソク",
-      "price": 175000,
-      "jan_code": "4521329226972",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 175000
-    },
-    {
-      "product_name": "タッグオールスターズ",
-      "site": "シンソク",
-      "price": 175000,
-      "jan_code": "4521329266558",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 175000
-    },
-    {
-      "product_name": "ミラクルツイン",
-      "site": "シンソク",
-      "price": 170000,
-      "jan_code": "4521329246970",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 170000
-    },
-    {
-      "product_name": "ドリームリーグ",
-      "site": "シンソク",
-      "price": 145000,
-      "jan_code": "4521329266183",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 145000
-    },
-    {
-      "product_name": "サン＆ムーン",
-      "site": "シンソク",
-      "price": 135000,
-      "jan_code": "4521329190857",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 135000
-    },
-    {
       "product_name": "イーブイヒーローズ",
-      "site": "シンソク",
-      "price": 120000,
+      "site": "トレカバンク",
+      "price": 125000,
       "jan_code": "4521329306513",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 120000
-    },
-    {
-      "product_name": "ウルトラムーン",
-      "site": "シンソク",
-      "price": 120000,
-      "jan_code": "4521329191799",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 120000
-    },
-    {
-      "product_name": "超爆インパクト",
-      "site": "シンソク",
-      "price": 120000,
-      "jan_code": "4521329226545",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 120000
-    },
-    {
-      "product_name": "リミックスバウト",
-      "site": "シンソク",
-      "price": 116000,
-      "jan_code": "4521329266107",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 116000
-    },
-    {
-      "product_name": "スカイレジェンド",
-      "site": "シンソク",
-      "price": 115000,
-      "jan_code": "4521329246956",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 115000
-    },
-    {
-      "product_name": "ドラゴンストーム",
-      "site": "シンソク",
-      "price": 115000,
-      "jan_code": "4521329226224",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 115000
-    },
-    {
-      "product_name": "ダブルブレイズ",
-      "site": "シンソク",
-      "price": 100000,
-      "jan_code": "4521329246468",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 100000
-    },
-    {
-      "product_name": "ウルトラフォース",
-      "site": "シンソク",
-      "price": 92000,
-      "jan_code": "4521329191867",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 92000
-    },
-    {
-      "product_name": "ナイトユニゾン",
-      "site": "シンソク",
-      "price": 92000,
-      "jan_code": "4521329246086",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 92000
-    },
-    {
-      "product_name": "vmaxライジング",
-      "site": "シンソク",
-      "price": 90000,
-      "jan_code": "4521329283913",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 90000
-    },
-    {
-      "product_name": "名探偵ピカチュウ",
-      "site": "シンソク",
-      "price": 88000,
-      "jan_code": "4521329266053",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 88000
-    },
-    {
-      "product_name": "ジージーエンド",
-      "site": "シンソク",
-      "price": 86000,
-      "jan_code": "4521329246703",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 86000
-    },
-    {
-      "product_name": "チャンピオンロード",
-      "site": "シンソク",
-      "price": 80000,
-      "jan_code": "4521329226316",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 80000
-    },
-    {
-      "product_name": "迅雷スパーク",
-      "site": "シンソク",
-      "price": 70000,
-      "jan_code": "4521329226521",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 70000
-    },
-    {
-      "product_name": "ウルトラサン",
-      "site": "シンソク",
-      "price": 70000,
-      "jan_code": "4521329191775",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 70000
-    },
-    {
-      "product_name": "禁断の光",
-      "site": "シンソク",
-      "price": 60000,
-      "jan_code": "4521329226156",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 60000
-    },
-    {
-      "product_name": "オルタージェネシス",
-      "site": "シンソク",
-      "price": 58000,
-      "jan_code": "4521329266329",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 58000
-    },
-    {
-      "product_name": "シールド",
-      "site": "シンソク",
-      "price": 55000,
-      "jan_code": "4521329266763",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 55000
     },
     {
       "product_name": "フュージョンアーツ",
-      "site": "シンソク",
-      "price": 53000,
+      "site": "トレカバンク",
+      "price": 55000,
       "jan_code": "4521329322629",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 53000
-    },
-    {
-      "product_name": "フェアリーライズ",
-      "site": "シンソク",
-      "price": 50000,
-      "jan_code": "4521329226507",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 50000
-    },
-    {
-      "product_name": "25th ANNIVERSARY COLLECTION",
-      "site": "シンソク",
-      "price": 50000,
-      "jan_code": "4521329322568",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 50000
-    },
-    {
-      "product_name": "仰天のボルテッカー",
-      "site": "シンソク",
-      "price": 46000,
-      "jan_code": "4521329290133",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 46000
-    },
-    {
-      "product_name": "反逆クラッシュ",
-      "site": "シンソク",
-      "price": 44000,
-      "jan_code": "4521329283999",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 44000
-    },
-    {
-      "product_name": "ロストアビス",
-      "site": "シンソク",
-      "price": 43000,
-      "jan_code": "4521329365824",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 43000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 52000
     },
     {
       "product_name": "フルメタルウォール",
-      "site": "シンソク",
+      "site": "トレカバンク",
       "price": 42000,
       "jan_code": "4521329246109",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 42000
     },
     {
-      "product_name": "ポケモンカード151",
-      "site": "シンソク",
-      "price": 40000,
-      "jan_code": "4521329346038",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 40000
-    },
-    {
-      "product_name": "双璧のファイター",
-      "site": "シンソク",
-      "price": 40000,
-      "jan_code": "4521329306360",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 40000
-    },
-    {
-      "product_name": "ソード",
-      "site": "シンソク",
-      "price": 40000,
-      "jan_code": "4521329266749",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 40000
-    },
-    {
-      "product_name": "ムゲンゾーン",
-      "site": "シンソク",
-      "price": 40000,
-      "jan_code": "4521329284040",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 40000
-    },
-    {
-      "product_name": "一撃マスター",
-      "site": "シンソク",
-      "price": 38000,
-      "jan_code": "4521329306148",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 38000
-    },
-    {
-      "product_name": "連撃マスター",
-      "site": "シンソク",
-      "price": 38000,
-      "jan_code": "4521329306162",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 38000
-    },
-    {
-      "product_name": "爆炎ウォーカー",
-      "site": "シンソク",
-      "price": 36000,
-      "jan_code": "4521329284026",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 36000
-    },
-    {
-      "product_name": "ダークオーダー",
-      "site": "シンソク",
-      "price": 35000,
-      "jan_code": "4521329226774",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 35000
-    },
-    {
-      "product_name": "伝説の鼓動",
-      "site": "シンソク",
-      "price": 30000,
-      "jan_code": "4521329290119",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 30000
-    },
-    {
-      "product_name": "VMAXクライマックス",
-      "site": "シンソク",
-      "price": 28000,
-      "jan_code": "4521329322698",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 28000
-    },
-    {
-      "product_name": "超電ブレイカー",
-      "site": "シンソク",
-      "price": 26000,
-      "jan_code": "4521329361505",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 26000
-    },
-    {
-      "product_name": "VSTARユニバース",
-      "site": "シンソク",
-      "price": 25000,
-      "jan_code": "4521329373362",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 25000
-    },
-    {
-      "product_name": "ブラックボルト",
-      "site": "シンソク",
-      "price": 21000,
-      "jan_code": "4521329427768",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 21000
-    },
-    {
-      "product_name": "スターバース",
-      "site": "シンソク",
-      "price": 20500,
-      "jan_code": "4521329323077",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 20500
-    },
-    {
-      "product_name": "シャイニースターv",
-      "site": "シンソク",
-      "price": 20000,
-      "jan_code": "4521329305981",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 20000
-    },
-    {
-      "product_name": "ホワイトフレア",
-      "site": "シンソク",
-      "price": 20000,
-      "jan_code": "4521329427782",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 20000
-    },
-    {
-      "product_name": "漆黒のガイスト",
-      "site": "シンソク",
-      "price": 20000,
-      "jan_code": "4521329306452",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 20000
-    },
-    {
-      "product_name": "ポケモンGO",
-      "site": "シンソク",
-      "price": 19100,
-      "jan_code": "4521329364582",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 19100
-    },
-    {
-      "product_name": "ロケット団の栄光",
-      "site": "シンソク",
-      "price": 19000,
-      "jan_code": "4521329374659",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 19000
-    },
-    {
-      "product_name": "パラダイムトリガー",
-      "site": "シンソク",
-      "price": 18800,
-      "jan_code": "4521329373126",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 18800
-    },
-    {
       "product_name": "ダークファンタズマ",
-      "site": "シンソク",
-      "price": 18500,
+      "site": "トレカバンク",
+      "price": 20000,
       "jan_code": "4521329365862",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 18500
-    },
-    {
-      "product_name": "タイムゲイザー",
-      "site": "シンソク",
-      "price": 17500,
-      "jan_code": "4521329364704",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 17500
-    },
-    {
-      "product_name": "黒炎の支配者",
-      "site": "シンソク",
-      "price": 17500,
-      "jan_code": "4521329346014",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 17500
-    },
-    {
-      "product_name": "トリプレットビート",
-      "site": "シンソク",
-      "price": 17000,
-      "jan_code": "4521329346274",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 17000
-    },
-    {
-      "product_name": "摩天パーフェクト",
-      "site": "シンソク",
-      "price": 17000,
-      "jan_code": "4521329322391",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 17000
-    },
-    {
-      "product_name": "白銀のランス",
-      "site": "シンソク",
-      "price": 17000,
-      "jan_code": "4521329306438",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 17000
-    },
-    {
-      "product_name": "熱風のアリーナ",
-      "site": "シンソク",
-      "price": 16800,
-      "jan_code": "4521329374758",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 16800
-    },
-    {
-      "product_name": "テラスタルフェスex",
-      "site": "シンソク",
-      "price": 15000,
-      "jan_code": "4521329362342",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 15000
-    },
-    {
-      "product_name": "楽園ドラゴーナ",
-      "site": "シンソク",
-      "price": 14800,
-      "jan_code": "4521329361352",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14800
-    },
-    {
-      "product_name": "30th CELEBRATION",
-      "site": "シンソク",
-      "price": 14800,
-      "jan_code": "4521329462424",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14800
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 19500
     },
     {
       "product_name": "スペースジャグラー",
-      "site": "シンソク",
+      "site": "トレカバンク",
       "price": 14500,
       "jan_code": "4521329364605",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14500
     },
     {
-      "product_name": "シャイニートレジャーex",
-      "site": "シンソク",
-      "price": 14000,
-      "jan_code": "4521329394824",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14000
-    },
-    {
-      "product_name": "レイジングサーフ",
-      "site": "シンソク",
-      "price": 13700,
-      "jan_code": "4521329391397",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 13700
-    },
-    {
-      "product_name": "インフェルノX",
-      "site": "シンソク",
-      "price": 13500,
-      "jan_code": "4521329431529",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 13500
-    },
-    {
       "product_name": "スカーレットex",
-      "site": "シンソク",
+      "site": "トレカバンク",
       "price": 13000,
       "jan_code": "4521329373515",
-      "condition_badge": "減額なし",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13000
     },
     {
-      "product_name": "バトルリージョン",
-      "site": "シンソク",
-      "price": 12800,
-      "jan_code": "4521329323244",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 12800
-    },
-    {
-      "product_name": "クリムゾンヘイズ",
-      "site": "シンソク",
-      "price": 11000,
-      "jan_code": "4521329361239",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 11000
-    },
-    {
-      "product_name": "ワイルドフォース",
-      "site": "シンソク",
-      "price": 10600,
-      "jan_code": "4521329394831",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10600
-    },
-    {
-      "product_name": "変幻の仮面",
-      "site": "シンソク",
-      "price": 10600,
-      "jan_code": "4521329362526",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10600
-    },
-    {
-      "product_name": "ナイトワンダラー",
-      "site": "シンソク",
-      "price": 10100,
-      "jan_code": "4521329362496",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10100
-    },
-    {
-      "product_name": "ステラミラクル",
-      "site": "シンソク",
-      "price": 10100,
-      "jan_code": "4521329361000",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10100
-    },
-    {
-      "product_name": "白熱のアルカナ",
-      "site": "シンソク",
-      "price": 10000,
-      "jan_code": "4521329365480",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "サイバージャッジ",
-      "site": "シンソク",
-      "price": 9900,
-      "jan_code": "4521329394848",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9900
-    },
-    {
-      "product_name": "スノーハザード",
-      "site": "シンソク",
-      "price": 9700,
-      "jan_code": "4521329346229",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9700
-    },
-    {
-      "product_name": "MEGAドリームex",
-      "site": "シンソク",
-      "price": 9500,
-      "jan_code": "4521329431932",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9500
-    },
-    {
-      "product_name": "古代の咆哮",
-      "site": "シンソク",
-      "price": 9200,
-      "jan_code": "4521329394732",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9200
-    },
-    {
-      "product_name": "クレイバースト",
-      "site": "シンソク",
-      "price": 9000,
-      "jan_code": "4521329346182",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
-    },
-    {
       "product_name": "バイオレットex",
-      "site": "シンソク",
-      "price": 8600,
+      "site": "トレカバンク",
+      "price": 9100,
       "jan_code": "4521329373539",
-      "condition_badge": "減額なし",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8600
-    },
-    {
-      "product_name": "バトルパートナーズ",
-      "site": "シンソク",
-      "price": 8500,
-      "jan_code": "4521329362649",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8500
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9100
     },
     {
       "product_name": "未来の一閃",
-      "site": "シンソク",
-      "price": 8500,
+      "site": "トレカバンク",
+      "price": 9000,
       "jan_code": "4521329394756",
-      "condition_badge": "減額なし",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8500
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
     },
     {
-      "product_name": "ムニキスゼロ",
-      "site": "シンソク",
-      "price": 6900,
-      "jan_code": "4521329432274",
-      "condition_badge": "減額なし",
+      "product_name": "30th CELEBRATION",
+      "site": "モバイル一番",
+      "price": 15000,
+      "jan_code": "4521329462424",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6900
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 15000
     },
     {
-      "product_name": "ニンジャスピナー",
-      "site": "シンソク",
-      "price": 6500,
-      "jan_code": "4521329432786",
-      "condition_badge": "減額なし",
+      "product_name": "30th CELEBRATION プレミアムデッキセット",
+      "site": "モバイル一番",
+      "price": 9000,
+      "jan_code": "4521329462189",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6500
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
     },
     {
-      "product_name": "メガブレイブ",
-      "site": "シンソク",
-      "price": 6200,
-      "jan_code": "4521329431161",
-      "condition_badge": "減額なし",
+      "product_name": "30th CELEBRATION FUTURISTIC BOX",
+      "site": "モバイル一番",
+      "price": 37000,
+      "jan_code": "4521329463872",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6200
-    },
-    {
-      "product_name": "メガシンフォニア",
-      "site": "シンソク",
-      "price": 6000,
-      "jan_code": "4521329431185",
-      "condition_badge": "減額なし",
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 37000
     },
     {
       "product_name": "アビスアイ",
-      "site": "シンソク",
-      "price": 6000,
+      "site": "モバイル一番",
+      "price": 6500,
       "jan_code": "4521329462127",
-      "condition_badge": "減額なし",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
     },
     {
-      "product_name": "ストームエメラルダ",
-      "site": "シンソク",
-      "price": 5800,
-      "jan_code": "4521329462233",
-      "condition_badge": "減額なし",
+      "product_name": "ニンジャスピナー",
+      "site": "モバイル一番",
+      "price": 6500,
+      "jan_code": "4521329432786",
+      "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 5800
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
+    },
+    {
+      "product_name": "ムニキスゼロ",
+      "site": "モバイル一番",
+      "price": 6500,
+      "jan_code": "4521329432274",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
+    },
+    {
+      "product_name": "MEGAドリームex",
+      "site": "モバイル一番",
+      "price": 9500,
+      "jan_code": "4521329431932",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
+    },
+    {
+      "product_name": "ポケモンGO",
+      "site": "モバイル一番",
+      "price": 11500,
+      "jan_code": "4521329364582",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 11500
+    },
+    {
+      "product_name": "スペシャルBOXポケモンセンターフクオカ",
+      "site": "モバイル一番",
+      "price": 6500,
+      "jan_code": "4521329431536",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
+    },
+    {
+      "product_name": "スペシャルBOXポケモンセンターヒロシマ",
+      "site": "モバイル一番",
+      "price": 9500,
+      "jan_code": "4521329427669",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
+    },
+    {
+      "product_name": "スペシャルBOXポケモンセンタートウホク",
+      "site": "モバイル一番",
+      "price": 8000,
+      "jan_code": "4521329431277",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8000
+    },
+    {
+      "product_name": "メガブレイブ",
+      "site": "モバイル一番",
+      "price": 7000,
+      "jan_code": "4521329431161",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 7000
+    },
+    {
+      "product_name": "メガシンフォニア",
+      "site": "モバイル一番",
+      "price": 6500,
+      "jan_code": "4521329431185",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
+    },
+    {
+      "product_name": "ブラックボルト",
+      "site": "モバイル一番",
+      "price": 20000,
+      "jan_code": "4521329427768",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20000
+    },
+    {
+      "product_name": "トリプレットビート",
+      "site": "モバイル一番",
+      "price": 17000,
+      "jan_code": "4521329346274",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 17000
+    },
+    {
+      "product_name": "ポケモンカード151",
+      "site": "モバイル一番",
+      "price": 43300,
+      "jan_code": "4521329346038",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 43300
+    },
+    {
+      "product_name": "シャイニートレジャーex",
+      "site": "モバイル一番",
+      "price": 15000,
+      "jan_code": "4521329394824",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 15000
+    },
+    {
+      "product_name": "クリムゾンヘイズ",
+      "site": "モバイル一番",
+      "price": 12200,
+      "jan_code": "4521329361239",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 12200
+    },
+    {
+      "product_name": "楽園ドラゴーナ",
+      "site": "モバイル一番",
+      "price": 15000,
+      "jan_code": "4521329361352",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 15000
     },
     {
       "product_name": "バイオレットex",
@@ -3067,47 +2057,47 @@
       "jan_code": "4521329373539",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8400
     },
     {
       "product_name": "スカーレットex",
       "site": "トレカラウンジ",
-      "price": 13100,
+      "price": 13000,
       "jan_code": "4521329373515",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13100
     },
     {
       "product_name": "トリプレットビート",
       "site": "トレカラウンジ",
-      "price": 17300,
+      "price": 17000,
       "jan_code": "4521329346274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17300
     },
     {
       "product_name": "クレイバースト",
       "site": "トレカラウンジ",
-      "price": 9500,
+      "price": 9000,
       "jan_code": "4521329346182",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
       "product_name": "スノーハザード",
       "site": "トレカラウンジ",
-      "price": 10000,
+      "price": 9600,
       "jan_code": "4521329346229",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -3117,7 +2107,7 @@
       "jan_code": "4521329346038",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
@@ -3127,17 +2117,17 @@
       "jan_code": "4521329346014",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17500
     },
     {
       "product_name": "レイジングサーフ",
       "site": "トレカラウンジ",
-      "price": 13500,
+      "price": 13200,
       "jan_code": "4521329391397",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13500
     },
     {
@@ -3147,7 +2137,7 @@
       "jan_code": "4521329394756",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
@@ -3157,27 +2147,27 @@
       "jan_code": "4521329394732",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9600
     },
     {
       "product_name": "シャイニートレジャーex",
       "site": "トレカラウンジ",
-      "price": 14600,
+      "price": 14500,
       "jan_code": "4521329394824",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14600
     },
     {
       "product_name": "サイバージャッジ",
       "site": "トレカラウンジ",
-      "price": 10400,
+      "price": 10000,
       "jan_code": "4521329394848",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10400
     },
     {
@@ -3187,7 +2177,7 @@
       "jan_code": "4521329394831",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10700
     },
     {
@@ -3197,7 +2187,7 @@
       "jan_code": "4521329361239",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10800
     },
     {
@@ -3207,27 +2197,27 @@
       "jan_code": "4521329362526",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
       "product_name": "ナイトワンダラー",
       "site": "トレカラウンジ",
-      "price": 10100,
+      "price": 9800,
       "jan_code": "4521329362496",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10100
     },
     {
       "product_name": "ステラミラクル",
       "site": "トレカラウンジ",
-      "price": 10400,
+      "price": 10000,
       "jan_code": "4521329361000",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10400
     },
     {
@@ -3237,7 +2227,7 @@
       "jan_code": "4521329361352",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15000
     },
     {
@@ -3247,7 +2237,7 @@
       "jan_code": "4521329361505",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 26000
     },
     {
@@ -3257,7 +2247,7 @@
       "jan_code": "4521329362342",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15300
     },
     {
@@ -3267,17 +2257,17 @@
       "jan_code": "4521329362649",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8000
     },
     {
       "product_name": "熱風のアリーナ",
       "site": "トレカラウンジ",
-      "price": 16900,
+      "price": 16300,
       "jan_code": "4521329374758",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16900
     },
     {
@@ -3287,7 +2277,7 @@
       "jan_code": "4521329374659",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
@@ -3297,7 +2287,7 @@
       "jan_code": "4521329427768",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 21200
     },
     {
@@ -3307,27 +2297,27 @@
       "jan_code": "4521329427782",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 20000
     },
     {
       "product_name": "メガブレイブ",
       "site": "トレカラウンジ",
-      "price": 6500,
+      "price": 6200,
       "jan_code": "4521329431161",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
       "product_name": "メガシンフォニア",
       "site": "トレカラウンジ",
-      "price": 5900,
+      "price": 5700,
       "jan_code": "4521329431185",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 5900
     },
     {
@@ -3337,7 +2327,7 @@
       "jan_code": "4521329431529",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15200
     },
     {
@@ -3347,17 +2337,17 @@
       "jan_code": "4521329431932",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10200
     },
     {
       "product_name": "ムニキスゼロ",
       "site": "トレカラウンジ",
-      "price": 7100,
+      "price": 7000,
       "jan_code": "4521329432274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 7100
     },
     {
@@ -3367,17 +2357,17 @@
       "jan_code": "4521329432786",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6800
     },
     {
       "product_name": "アビスアイ",
       "site": "トレカラウンジ",
-      "price": 6000,
+      "price": 5600,
       "jan_code": "4521329462127",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -3387,17 +2377,17 @@
       "jan_code": "4521329462233",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 5800
     },
     {
       "product_name": "30th CELEBRATION",
       "site": "トレカラウンジ",
-      "price": 14500,
+      "price": 15200,
       "jan_code": "4521329462424",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14500
     },
     {
@@ -3407,7 +2397,7 @@
       "jan_code": "4521329266749",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 46000
     },
     {
@@ -3417,7 +2407,7 @@
       "jan_code": "4521329266763",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 57000
     },
     {
@@ -3427,7 +2417,7 @@
       "jan_code": "4521329283913",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 110000
     },
     {
@@ -3437,7 +2427,7 @@
       "jan_code": "4521329283999",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 50000
     },
     {
@@ -3447,7 +2437,7 @@
       "jan_code": "4521329284026",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
@@ -3457,7 +2447,7 @@
       "jan_code": "4521329284040",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
@@ -3467,7 +2457,7 @@
       "jan_code": "4521329290119",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 30000
     },
     {
@@ -3477,7 +2467,7 @@
       "jan_code": "4521329290133",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 43200
     },
     {
@@ -3487,57 +2477,57 @@
       "jan_code": "4521329305981",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18800
     },
     {
       "product_name": "連撃マスター",
       "site": "トレカラウンジ",
-      "price": 40000,
+      "price": 37000,
       "jan_code": "4521329306162",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
       "product_name": "一撃マスター",
       "site": "トレカラウンジ",
-      "price": 40000,
+      "price": 38000,
       "jan_code": "4521329306148",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
       "product_name": "双璧のファイター",
       "site": "トレカラウンジ",
-      "price": 38000,
+      "price": 36000,
       "jan_code": "4521329306360",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 38000
     },
     {
       "product_name": "漆黒のガイスト",
       "site": "トレカラウンジ",
-      "price": 19000,
+      "price": 18500,
       "jan_code": "4521329306452",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
       "product_name": "白銀のランス",
       "site": "トレカラウンジ",
-      "price": 17000,
+      "price": 16500,
       "jan_code": "4521329306438",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
@@ -3547,7 +2537,7 @@
       "jan_code": "4521329306513",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 112000
     },
     {
@@ -3557,7 +2547,7 @@
       "jan_code": "4521329322384",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 201000
     },
     {
@@ -3567,17 +2557,17 @@
       "jan_code": "4521329322391",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
       "product_name": "フュージョンアーツ",
       "site": "トレカラウンジ",
-      "price": 52000,
+      "price": 50000,
       "jan_code": "4521329322629",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 52000
     },
     {
@@ -3587,77 +2577,77 @@
       "jan_code": "4521329322568",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 48000
     },
     {
       "product_name": "VMAXクライマックス",
       "site": "トレカラウンジ",
-      "price": 27400,
+      "price": 26500,
       "jan_code": "4521329322698",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 27400
     },
     {
       "product_name": "スターバース",
       "site": "トレカラウンジ",
-      "price": 21000,
+      "price": 20000,
       "jan_code": "4521329323077",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 21000
     },
     {
       "product_name": "バトルリージョン",
       "site": "トレカラウンジ",
-      "price": 11800,
+      "price": 11500,
       "jan_code": "4521329323244",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 11800
     },
     {
       "product_name": "スペースジャグラー",
       "site": "トレカラウンジ",
-      "price": 14500,
+      "price": 14000,
       "jan_code": "4521329364605",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14500
     },
     {
       "product_name": "タイムゲイザー",
       "site": "トレカラウンジ",
-      "price": 17700,
+      "price": 17500,
       "jan_code": "4521329364704",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17700
     },
     {
       "product_name": "ダークファンタズマ",
       "site": "トレカラウンジ",
-      "price": 19300,
+      "price": 18800,
       "jan_code": "4521329365862",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19300
     },
     {
       "product_name": "ポケモンGO",
       "site": "トレカラウンジ",
-      "price": 19000,
+      "price": 18500,
       "jan_code": "4521329364582",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
@@ -3667,7 +2657,7 @@
       "jan_code": "4521329365824",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 41300
     },
     {
@@ -3677,7 +2667,7 @@
       "jan_code": "4521329365480",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
@@ -3687,17 +2677,17 @@
       "jan_code": "4521329373126",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18200
     },
     {
       "product_name": "VSTARユニバース",
       "site": "トレカラウンジ",
-      "price": 24500,
+      "price": 24000,
       "jan_code": "4521329373362",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 24500
     },
     {
@@ -3707,7 +2697,7 @@
       "jan_code": "4521329190792",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 680000
     },
     {
@@ -3717,7 +2707,7 @@
       "jan_code": "4521329190785",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 230000
     },
     {
@@ -3727,7 +2717,7 @@
       "jan_code": "4521329190857",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 110000
     },
     {
@@ -3737,7 +2727,7 @@
       "jan_code": "4521329190945",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 230000
     },
     {
@@ -3747,7 +2737,7 @@
       "jan_code": "4521329190938",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 220000
     },
     {
@@ -3757,7 +2747,7 @@
       "jan_code": "4521329190976",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 550000
     },
     {
@@ -3767,7 +2757,7 @@
       "jan_code": "4521329191355",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 180000
     },
     {
@@ -3777,7 +2767,7 @@
       "jan_code": "4521329191324",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 580000
     },
     {
@@ -3787,7 +2777,7 @@
       "jan_code": "4521329191393",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 700000
     },
     {
@@ -3797,7 +2787,7 @@
       "jan_code": "4521329191713",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 250000
     },
     {
@@ -3807,7 +2797,7 @@
       "jan_code": "4521329191690",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 190000
     },
     {
@@ -3817,7 +2807,7 @@
       "jan_code": "4521329224992",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 1200000
     },
     {
@@ -3827,7 +2817,7 @@
       "jan_code": "4521329191799",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 125000
     },
     {
@@ -3837,7 +2827,7 @@
       "jan_code": "4521329191775",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 67000
     },
     {
@@ -3847,7 +2837,7 @@
       "jan_code": "4521329191867",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 95000
     },
     {
@@ -3857,7 +2847,7 @@
       "jan_code": "4521329226156",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 58000
     },
     {
@@ -3867,7 +2857,7 @@
       "jan_code": "4521329226224",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 100000
     },
     {
@@ -3877,7 +2867,7 @@
       "jan_code": "4521329226316",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 95000
     },
     {
@@ -3887,7 +2877,7 @@
       "jan_code": "4521329226262",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 350000
     },
     {
@@ -3897,7 +2887,7 @@
       "jan_code": "4521329226521",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 73000
     },
     {
@@ -3907,7 +2897,7 @@
       "jan_code": "4521329226507",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 60000
     },
     {
@@ -3917,7 +2907,7 @@
       "jan_code": "4521329226545",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 115000
     },
     {
@@ -3927,7 +2917,7 @@
       "jan_code": "4521329226774",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 45000
     },
     {
@@ -3937,7 +2927,7 @@
       "jan_code": "4521329226972",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 178000
     },
     {
@@ -3947,7 +2937,7 @@
       "jan_code": "4521329246048",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 420000
     },
     {
@@ -3957,7 +2947,7 @@
       "jan_code": "4521329246086",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 95000
     },
     {
@@ -3967,7 +2957,7 @@
       "jan_code": "4521329246109",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 42000
     },
     {
@@ -3977,7 +2967,7 @@
       "jan_code": "4521329246468",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 110000
     },
     {
@@ -3987,7 +2977,7 @@
       "jan_code": "4521329266053",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 90000
     },
     {
@@ -3997,7 +2987,7 @@
       "jan_code": "4521329246703",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 85000
     },
     {
@@ -4007,7 +2997,7 @@
       "jan_code": "4521329246956",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 115000
     },
     {
@@ -4017,7 +3007,7 @@
       "jan_code": "4521329246970",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 170000
     },
     {
@@ -4027,7 +3017,7 @@
       "jan_code": "4521329266107",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 120000
     },
     {
@@ -4037,27 +3027,27 @@
       "jan_code": "4521329266183",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 145000
     },
     {
       "product_name": "オルタージェネシス",
       "site": "トレカラウンジ",
-      "price": 58000,
+      "price": 55000,
       "jan_code": "4521329266329",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 58000
     },
     {
       "product_name": "タッグオールスターズ",
       "site": "トレカラウンジ",
-      "price": 172000,
+      "price": 171000,
       "jan_code": "4521329266558",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 172000
     },
     {
@@ -4067,27 +3057,27 @@
       "jan_code": "4521329190990",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 850000
     },
     {
       "product_name": "イーブイヒーローズ イーブイズセット",
       "site": "トレカラウンジ",
-      "price": 270000,
+      "price": 265000,
       "jan_code": "4521329322407",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 270000
     },
     {
       "product_name": "25th ANNIVERSARY GOLDEN BOX",
       "site": "トレカラウンジ",
-      "price": 150000,
+      "price": 140000,
       "jan_code": "4521329322605",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 150000
     },
     {
@@ -4097,7 +3087,7 @@
       "jan_code": "4521329427300",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 22100
     },
     {
@@ -4107,7 +3097,7 @@
       "jan_code": "4521329427324",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18200
     },
     {
@@ -4117,7 +3107,7 @@
       "jan_code": "4521329431277",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
@@ -4127,7 +3117,7 @@
       "jan_code": "4521329427669",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
@@ -4137,7 +3127,7 @@
       "jan_code": "4521329431536",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9500
     },
     {
@@ -4147,7 +3137,7 @@
       "jan_code": "4521329462189",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -4157,8 +3147,998 @@
       "jan_code": "4521329463872",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
+    },
+    {
+      "product_name": "GXバトルブースト",
+      "site": "シンソク",
+      "price": 1200000,
+      "jan_code": "4521329224992",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 1200000
+    },
+    {
+      "product_name": "THE BEST OF XY",
+      "site": "シンソク",
+      "price": 850000,
+      "jan_code": "4521329190990",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 850000
+    },
+    {
+      "product_name": "ひかる伝説",
+      "site": "シンソク",
+      "price": 750000,
+      "jan_code": "4521329191393",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 750000
+    },
+    {
+      "product_name": "闘う虹を見たか",
+      "site": "シンソク",
+      "price": 590000,
+      "jan_code": "4521329191324",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 590000
+    },
+    {
+      "product_name": "新たなる試練の向こう",
+      "site": "シンソク",
+      "price": 580000,
+      "jan_code": "4521329190976",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 580000
+    },
+    {
+      "product_name": "タッグボルト",
+      "site": "シンソク",
+      "price": 400000,
+      "jan_code": "4521329246048",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 420000
+    },
+    {
+      "product_name": "裂空のカリスマ",
+      "site": "シンソク",
+      "price": 360000,
+      "jan_code": "4521329226262",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 360000
+    },
+    {
+      "product_name": "超次元の暴獣",
+      "site": "シンソク",
+      "price": 260000,
+      "jan_code": "4521329191713",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 260000
+    },
+    {
+      "product_name": "アローラの月光",
+      "site": "シンソク",
+      "price": 240000,
+      "jan_code": "4521329190945",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 240000
+    },
+    {
+      "product_name": "キミを待つ島々",
+      "site": "シンソク",
+      "price": 230000,
+      "jan_code": "4521329190938",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 230000
+    },
+    {
+      "product_name": "光を喰らう闇",
+      "site": "シンソク",
+      "price": 220000,
+      "jan_code": "4521329191355",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 220000
+    },
+    {
+      "product_name": "蒼空ストリーム",
+      "site": "シンソク",
+      "price": 210000,
+      "jan_code": "4521329322384",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 211000
+    },
+    {
+      "product_name": "覚醒の勇者",
+      "site": "シンソク",
+      "price": 190000,
+      "jan_code": "4521329191690",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 190000
+    },
+    {
+      "product_name": "ウルトラシャイニー",
+      "site": "シンソク",
+      "price": 175000,
+      "jan_code": "4521329226972",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 175000
+    },
+    {
+      "product_name": "タッグオールスターズ",
+      "site": "シンソク",
+      "price": 175000,
+      "jan_code": "4521329266558",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 175000
+    },
+    {
+      "product_name": "ミラクルツイン",
+      "site": "シンソク",
+      "price": 170000,
+      "jan_code": "4521329246970",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 170000
+    },
+    {
+      "product_name": "ドリームリーグ",
+      "site": "シンソク",
+      "price": 145000,
+      "jan_code": "4521329266183",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 145000
+    },
+    {
+      "product_name": "サン＆ムーン",
+      "site": "シンソク",
+      "price": 135000,
+      "jan_code": "4521329190857",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 135000
+    },
+    {
+      "product_name": "ウルトラムーン",
+      "site": "シンソク",
+      "price": 120000,
+      "jan_code": "4521329191799",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 120000
+    },
+    {
+      "product_name": "超爆インパクト",
+      "site": "シンソク",
+      "price": 120000,
+      "jan_code": "4521329226545",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 120000
+    },
+    {
+      "product_name": "イーブイヒーローズ",
+      "site": "シンソク",
+      "price": 115000,
+      "jan_code": "4521329306513",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 120000
+    },
+    {
+      "product_name": "スカイレジェンド",
+      "site": "シンソク",
+      "price": 115000,
+      "jan_code": "4521329246956",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 115000
+    },
+    {
+      "product_name": "リミックスバウト",
+      "site": "シンソク",
+      "price": 115000,
+      "jan_code": "4521329266107",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 116000
+    },
+    {
+      "product_name": "ドラゴンストーム",
+      "site": "シンソク",
+      "price": 115000,
+      "jan_code": "4521329226224",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 115000
+    },
+    {
+      "product_name": "ダブルブレイズ",
+      "site": "シンソク",
+      "price": 100000,
+      "jan_code": "4521329246468",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 100000
+    },
+    {
+      "product_name": "ナイトユニゾン",
+      "site": "シンソク",
+      "price": 92000,
+      "jan_code": "4521329246086",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 92000
+    },
+    {
+      "product_name": "ウルトラフォース",
+      "site": "シンソク",
+      "price": 90000,
+      "jan_code": "4521329191867",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 92000
+    },
+    {
+      "product_name": "vmaxライジング",
+      "site": "シンソク",
+      "price": 90000,
+      "jan_code": "4521329283913",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 90000
+    },
+    {
+      "product_name": "名探偵ピカチュウ",
+      "site": "シンソク",
+      "price": 88000,
+      "jan_code": "4521329266053",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 88000
+    },
+    {
+      "product_name": "ジージーエンド",
+      "site": "シンソク",
+      "price": 86000,
+      "jan_code": "4521329246703",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 86000
+    },
+    {
+      "product_name": "チャンピオンロード",
+      "site": "シンソク",
+      "price": 80000,
+      "jan_code": "4521329226316",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 80000
+    },
+    {
+      "product_name": "迅雷スパーク",
+      "site": "シンソク",
+      "price": 70000,
+      "jan_code": "4521329226521",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 70000
+    },
+    {
+      "product_name": "ウルトラサン",
+      "site": "シンソク",
+      "price": 70000,
+      "jan_code": "4521329191775",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 70000
+    },
+    {
+      "product_name": "禁断の光",
+      "site": "シンソク",
+      "price": 60000,
+      "jan_code": "4521329226156",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 60000
+    },
+    {
+      "product_name": "オルタージェネシス",
+      "site": "シンソク",
+      "price": 58000,
+      "jan_code": "4521329266329",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 58000
+    },
+    {
+      "product_name": "シールド",
+      "site": "シンソク",
+      "price": 55000,
+      "jan_code": "4521329266763",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 55000
+    },
+    {
+      "product_name": "フュージョンアーツ",
+      "site": "シンソク",
+      "price": 53000,
+      "jan_code": "4521329322629",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 53000
+    },
+    {
+      "product_name": "フェアリーライズ",
+      "site": "シンソク",
+      "price": 50000,
+      "jan_code": "4521329226507",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 50000
+    },
+    {
+      "product_name": "25th ANNIVERSARY COLLECTION",
+      "site": "シンソク",
+      "price": 48000,
+      "jan_code": "4521329322568",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 50000
+    },
+    {
+      "product_name": "仰天のボルテッカー",
+      "site": "シンソク",
+      "price": 45000,
+      "jan_code": "4521329290133",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 46000
+    },
+    {
+      "product_name": "反逆クラッシュ",
+      "site": "シンソク",
+      "price": 44000,
+      "jan_code": "4521329283999",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 44000
+    },
+    {
+      "product_name": "フルメタルウォール",
+      "site": "シンソク",
+      "price": 42000,
+      "jan_code": "4521329246109",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 42000
+    },
+    {
+      "product_name": "ロストアビス",
+      "site": "シンソク",
+      "price": 42000,
+      "jan_code": "4521329365824",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 43000
+    },
+    {
+      "product_name": "双璧のファイター",
+      "site": "シンソク",
+      "price": 40000,
+      "jan_code": "4521329306360",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 40000
+    },
+    {
+      "product_name": "ソード",
+      "site": "シンソク",
+      "price": 40000,
+      "jan_code": "4521329266749",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 40000
+    },
+    {
+      "product_name": "ムゲンゾーン",
+      "site": "シンソク",
+      "price": 40000,
+      "jan_code": "4521329284040",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 40000
+    },
+    {
+      "product_name": "ポケモンカード151",
+      "site": "シンソク",
+      "price": 38000,
+      "jan_code": "4521329346038",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 40000
+    },
+    {
+      "product_name": "爆炎ウォーカー",
+      "site": "シンソク",
+      "price": 36000,
+      "jan_code": "4521329284026",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 36000
+    },
+    {
+      "product_name": "一撃マスター",
+      "site": "シンソク",
+      "price": 36000,
+      "jan_code": "4521329306148",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 38000
+    },
+    {
+      "product_name": "連撃マスター",
+      "site": "シンソク",
+      "price": 36000,
+      "jan_code": "4521329306162",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 38000
+    },
+    {
+      "product_name": "ダークオーダー",
+      "site": "シンソク",
+      "price": 35000,
+      "jan_code": "4521329226774",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 35000
+    },
+    {
+      "product_name": "伝説の鼓動",
+      "site": "シンソク",
+      "price": 30000,
+      "jan_code": "4521329290119",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 30000
+    },
+    {
+      "product_name": "VMAXクライマックス",
+      "site": "シンソク",
+      "price": 27000,
+      "jan_code": "4521329322698",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 28000
+    },
+    {
+      "product_name": "超電ブレイカー",
+      "site": "シンソク",
+      "price": 25500,
+      "jan_code": "4521329361505",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 26000
+    },
+    {
+      "product_name": "VSTARユニバース",
+      "site": "シンソク",
+      "price": 25000,
+      "jan_code": "4521329373362",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 25000
+    },
+    {
+      "product_name": "スターバース",
+      "site": "シンソク",
+      "price": 20500,
+      "jan_code": "4521329323077",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20500
+    },
+    {
+      "product_name": "ブラックボルト",
+      "site": "シンソク",
+      "price": 20500,
+      "jan_code": "4521329427768",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 21000
+    },
+    {
+      "product_name": "ホワイトフレア",
+      "site": "シンソク",
+      "price": 19700,
+      "jan_code": "4521329427782",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20000
+    },
+    {
+      "product_name": "ポケモンGO",
+      "site": "シンソク",
+      "price": 19100,
+      "jan_code": "4521329364582",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 19100
+    },
+    {
+      "product_name": "シャイニースターv",
+      "site": "シンソク",
+      "price": 19000,
+      "jan_code": "4521329305981",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20000
+    },
+    {
+      "product_name": "ロケット団の栄光",
+      "site": "シンソク",
+      "price": 19000,
+      "jan_code": "4521329374659",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 19000
+    },
+    {
+      "product_name": "漆黒のガイスト",
+      "site": "シンソク",
+      "price": 19000,
+      "jan_code": "4521329306452",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20000
+    },
+    {
+      "product_name": "パラダイムトリガー",
+      "site": "シンソク",
+      "price": 18800,
+      "jan_code": "4521329373126",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 18800
+    },
+    {
+      "product_name": "ダークファンタズマ",
+      "site": "シンソク",
+      "price": 18500,
+      "jan_code": "4521329365862",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 18500
+    },
+    {
+      "product_name": "タイムゲイザー",
+      "site": "シンソク",
+      "price": 17500,
+      "jan_code": "4521329364704",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 17500
+    },
+    {
+      "product_name": "トリプレットビート",
+      "site": "シンソク",
+      "price": 17000,
+      "jan_code": "4521329346274",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 17000
+    },
+    {
+      "product_name": "摩天パーフェクト",
+      "site": "シンソク",
+      "price": 17000,
+      "jan_code": "4521329322391",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 17000
+    },
+    {
+      "product_name": "熱風のアリーナ",
+      "site": "シンソク",
+      "price": 16800,
+      "jan_code": "4521329374758",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 16800
+    },
+    {
+      "product_name": "白銀のランス",
+      "site": "シンソク",
+      "price": 16500,
+      "jan_code": "4521329306438",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 17000
+    },
+    {
+      "product_name": "黒炎の支配者",
+      "site": "シンソク",
+      "price": 16000,
+      "jan_code": "4521329346014",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 17500
+    },
+    {
+      "product_name": "テラスタルフェスex",
+      "site": "シンソク",
+      "price": 14800,
+      "jan_code": "4521329362342",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 15000
+    },
+    {
+      "product_name": "楽園ドラゴーナ",
+      "site": "シンソク",
+      "price": 14800,
+      "jan_code": "4521329361352",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14800
+    },
+    {
+      "product_name": "30th CELEBRATION",
+      "site": "シンソク",
+      "price": 14800,
+      "jan_code": "4521329462424",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14800
+    },
+    {
+      "product_name": "シャイニートレジャーex",
+      "site": "シンソク",
+      "price": 14000,
+      "jan_code": "4521329394824",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14000
+    },
+    {
+      "product_name": "スペースジャグラー",
+      "site": "シンソク",
+      "price": 14000,
+      "jan_code": "4521329364605",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14500
+    },
+    {
+      "product_name": "レイジングサーフ",
+      "site": "シンソク",
+      "price": 13000,
+      "jan_code": "4521329391397",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 13700
+    },
+    {
+      "product_name": "スカーレットex",
+      "site": "シンソク",
+      "price": 13000,
+      "jan_code": "4521329373515",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 13000
+    },
+    {
+      "product_name": "インフェルノX",
+      "site": "シンソク",
+      "price": 13000,
+      "jan_code": "4521329431529",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 13500
+    },
+    {
+      "product_name": "バトルリージョン",
+      "site": "シンソク",
+      "price": 12800,
+      "jan_code": "4521329323244",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 12800
+    },
+    {
+      "product_name": "クリムゾンヘイズ",
+      "site": "シンソク",
+      "price": 10800,
+      "jan_code": "4521329361239",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 11000
+    },
+    {
+      "product_name": "ワイルドフォース",
+      "site": "シンソク",
+      "price": 10600,
+      "jan_code": "4521329394831",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10600
+    },
+    {
+      "product_name": "変幻の仮面",
+      "site": "シンソク",
+      "price": 10600,
+      "jan_code": "4521329362526",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10600
+    },
+    {
+      "product_name": "ナイトワンダラー",
+      "site": "シンソク",
+      "price": 10100,
+      "jan_code": "4521329362496",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10100
+    },
+    {
+      "product_name": "ステラミラクル",
+      "site": "シンソク",
+      "price": 10100,
+      "jan_code": "4521329361000",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10100
+    },
+    {
+      "product_name": "サイバージャッジ",
+      "site": "シンソク",
+      "price": 9900,
+      "jan_code": "4521329394848",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9900
+    },
+    {
+      "product_name": "スノーハザード",
+      "site": "シンソク",
+      "price": 9700,
+      "jan_code": "4521329346229",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9700
+    },
+    {
+      "product_name": "白熱のアルカナ",
+      "site": "シンソク",
+      "price": 9500,
+      "jan_code": "4521329365480",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10000
+    },
+    {
+      "product_name": "古代の咆哮",
+      "site": "シンソク",
+      "price": 9200,
+      "jan_code": "4521329394732",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9200
+    },
+    {
+      "product_name": "MEGAドリームex",
+      "site": "シンソク",
+      "price": 9000,
+      "jan_code": "4521329431932",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
+    },
+    {
+      "product_name": "クレイバースト",
+      "site": "シンソク",
+      "price": 8800,
+      "jan_code": "4521329346182",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
+    },
+    {
+      "product_name": "バイオレットex",
+      "site": "シンソク",
+      "price": 8500,
+      "jan_code": "4521329373539",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8600
+    },
+    {
+      "product_name": "バトルパートナーズ",
+      "site": "シンソク",
+      "price": 8500,
+      "jan_code": "4521329362649",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8500
+    },
+    {
+      "product_name": "未来の一閃",
+      "site": "シンソク",
+      "price": 8500,
+      "jan_code": "4521329394756",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8500
+    },
+    {
+      "product_name": "ムニキスゼロ",
+      "site": "シンソク",
+      "price": 6800,
+      "jan_code": "4521329432274",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6900
+    },
+    {
+      "product_name": "メガブレイブ",
+      "site": "シンソク",
+      "price": 6200,
+      "jan_code": "4521329431161",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6200
+    },
+    {
+      "product_name": "ニンジャスピナー",
+      "site": "シンソク",
+      "price": 6000,
+      "jan_code": "4521329432786",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
+    },
+    {
+      "product_name": "メガシンフォニア",
+      "site": "シンソク",
+      "price": 5800,
+      "jan_code": "4521329431185",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6000
+    },
+    {
+      "product_name": "アビスアイ",
+      "site": "シンソク",
+      "price": 5800,
+      "jan_code": "4521329462127",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6000
+    },
+    {
+      "product_name": "ストームエメラルダ",
+      "site": "シンソク",
+      "price": 5800,
+      "jan_code": "4521329462233",
+      "condition_badge": "減額なし",
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 5800
     },
     {
       "product_name": "30th CELEBRATION",
@@ -4167,7 +4147,7 @@
       "jan_code": "4521329462424",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15000
     },
     {
@@ -4177,7 +4157,7 @@
       "jan_code": "4521329463872",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
     },
     {
@@ -4187,18 +4167,18 @@
       "jan_code": "4521329462189",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8500
     },
     {
       "product_name": "ストームエメラルダ",
       "site": "Runto買取",
-      "price": 6300,
+      "price": 6200,
       "jan_code": "4521329462233",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6200
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6300
     },
     {
       "product_name": "アビスアイ",
@@ -4207,7 +4187,7 @@
       "jan_code": "4521329462127",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
@@ -4217,7 +4197,7 @@
       "jan_code": "4521329432786",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
@@ -4227,7 +4207,7 @@
       "jan_code": "4521329432274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 7000
     },
     {
@@ -4237,8 +4217,8 @@
       "jan_code": "4521329431932",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
     },
     {
       "product_name": "スペシャルBOXポケモンセンターフクオカ",
@@ -4247,7 +4227,7 @@
       "jan_code": "4521329431536",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8000
     },
     {
@@ -4257,7 +4237,7 @@
       "jan_code": "4521329431529",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14000
     },
     {
@@ -4267,7 +4247,7 @@
       "jan_code": "4521329427669",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -4277,7 +4257,7 @@
       "jan_code": "4521329431277",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8000
     },
     {
@@ -4287,7 +4267,7 @@
       "jan_code": "4521329431185",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6000
     },
     {
@@ -4297,7 +4277,7 @@
       "jan_code": "4521329431161",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 6500
     },
     {
@@ -4307,7 +4287,7 @@
       "jan_code": "4521329427782",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18000
     },
     {
@@ -4317,7 +4297,7 @@
       "jan_code": "4521329427768",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 20000
     },
     {
@@ -4327,8 +4307,8 @@
       "jan_code": "4521329374659",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 19000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 18000
     },
     {
       "product_name": "熱風のアリーナ",
@@ -4337,7 +4317,7 @@
       "jan_code": "4521329374758",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
@@ -4347,7 +4327,7 @@
       "jan_code": "4521329362649",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8500
     },
     {
@@ -4357,7 +4337,7 @@
       "jan_code": "4521329362342",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15000
     },
     {
@@ -4367,7 +4347,7 @@
       "jan_code": "4521329361505",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 26000
     },
     {
@@ -4377,7 +4357,7 @@
       "jan_code": "4521329361352",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 15000
     },
     {
@@ -4387,7 +4367,7 @@
       "jan_code": "4521329361000",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -4397,7 +4377,7 @@
       "jan_code": "4521329362496",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10000
     },
     {
@@ -4407,7 +4387,7 @@
       "jan_code": "4521329362526",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
@@ -4417,7 +4397,7 @@
       "jan_code": "4521329361239",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 11000
     },
     {
@@ -4427,8 +4407,8 @@
       "jan_code": "4521329394848",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
     },
     {
       "product_name": "ワイルドフォース",
@@ -4437,7 +4417,7 @@
       "jan_code": "4521329394831",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 10500
     },
     {
@@ -4447,7 +4427,7 @@
       "jan_code": "4521329394824",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 14500
     },
     {
@@ -4457,7 +4437,7 @@
       "jan_code": "4521329394756",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
@@ -4467,7 +4447,7 @@
       "jan_code": "4521329394732",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9400
     },
     {
@@ -4477,8 +4457,8 @@
       "jan_code": "4521329391397",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 12000
     },
     {
       "product_name": "スカーレットex",
@@ -4487,7 +4467,7 @@
       "jan_code": "4521329373515",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13000
     },
     {
@@ -4497,8 +4477,8 @@
       "jan_code": "4521329346014",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 17500
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 17000
     },
     {
       "product_name": "トリプレットビート",
@@ -4507,7 +4487,7 @@
       "jan_code": "4521329346274",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 16500
     },
     {
@@ -4517,8 +4497,8 @@
       "jan_code": "4521329346182",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
     },
     {
       "product_name": "パラダイムトリガー",
@@ -4527,8 +4507,8 @@
       "jan_code": "4521329373126",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 19500
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 19000
     },
     {
       "product_name": "白熱のアルカナ",
@@ -4537,7 +4517,7 @@
       "jan_code": "4521329365480",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 9000
     },
     {
@@ -4547,7 +4527,7 @@
       "jan_code": "4521329373539",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 8500
     },
     {
@@ -4557,8 +4537,8 @@
       "jan_code": "4521329346229",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
     },
     {
       "product_name": "シャイニースターv",
@@ -4567,7 +4547,7 @@
       "jan_code": "4521329305981",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
@@ -4577,7 +4557,7 @@
       "jan_code": "4521329322698",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 28000
     },
     {
@@ -4587,7 +4567,7 @@
       "jan_code": "4521329322605",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 160000
     },
     {
@@ -4597,7 +4577,7 @@
       "jan_code": "4521329322629",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 50000
     },
     {
@@ -4607,7 +4587,7 @@
       "jan_code": "4521329306452",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 19000
     },
     {
@@ -4617,7 +4597,7 @@
       "jan_code": "4521329306438",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17000
     },
     {
@@ -4627,7 +4607,7 @@
       "jan_code": "4521329322391",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18000
     },
     {
@@ -4637,7 +4617,7 @@
       "jan_code": "4521329364704",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 18000
     },
     {
@@ -4647,7 +4627,7 @@
       "jan_code": "4521329266053",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 88000
     },
     {
@@ -4657,7 +4637,7 @@
       "jan_code": "4521329322384",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 210000
     },
     {
@@ -4667,7 +4647,7 @@
       "jan_code": "4521329364605",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 13000
     },
     {
@@ -4677,7 +4657,7 @@
       "jan_code": "4521329306162",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 42000
     },
     {
@@ -4687,7 +4667,7 @@
       "jan_code": "4521329306148",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 42000
     },
     {
@@ -4697,8 +4677,18 @@
       "jan_code": "4521329306360",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 40000
+    },
+    {
+      "product_name": "仰天のボルテッカー",
+      "site": "Runto買取",
+      "price": 40000,
+      "jan_code": "4521329290133",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 47000
     },
     {
       "product_name": "25th ANNIVERSARY COLLECTION",
@@ -4707,7 +4697,7 @@
       "jan_code": "4521329322568",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 48000
     },
     {
@@ -4717,8 +4707,18 @@
       "jan_code": "4521329266763",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 135000
+    },
+    {
+      "product_name": "スターバース",
+      "site": "Runto買取",
+      "price": 19500,
+      "jan_code": "4521329323077",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20500
     },
     {
       "product_name": "イーブイヒーローズ",
@@ -4727,17 +4727,17 @@
       "jan_code": "4521329306513",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 115000
     },
     {
       "product_name": "バトルリージョン",
       "site": "Runto買取",
-      "price": 12500,
+      "price": 12000,
       "jan_code": "4521329323244",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 12500
     },
     {
@@ -4747,17 +4747,17 @@
       "jan_code": "4521329246048",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 420000
     },
     {
       "product_name": "ウルトラシャイニー",
       "site": "Runto買取",
-      "price": 160000,
+      "price": 165000,
       "jan_code": "4521329226972",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 160000
     },
     {
@@ -4767,7 +4767,7 @@
       "jan_code": "4521329191393",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 800000
     },
     {
@@ -4777,18 +4777,28 @@
       "jan_code": "4521329226262",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 350000
     },
     {
       "product_name": "サン＆ムーン",
       "site": "Runto買取",
-      "price": 750000,
+      "price": 700000,
       "jan_code": "4521329190857",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 750000
+    },
+    {
+      "product_name": "ダークファンタズマ",
+      "site": "Runto買取",
+      "price": 18000,
+      "jan_code": "4521329365862",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20500
     },
     {
       "product_name": "ドリームリーグ",
@@ -4797,7 +4807,7 @@
       "jan_code": "4521329266183",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 150000
     },
     {
@@ -4807,7 +4817,7 @@
       "jan_code": "4521329246970",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 178000
     },
     {
@@ -4817,7 +4827,7 @@
       "jan_code": "4521329266329",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 50000
     },
     {
@@ -4827,7 +4837,7 @@
       "jan_code": "4521329266558",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 175000
     },
     {
@@ -4837,7 +4847,7 @@
       "jan_code": "4521329246468",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 95000
     },
     {
@@ -4847,7 +4857,7 @@
       "jan_code": "4521329246086",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 100000
     },
     {
@@ -4857,7 +4867,7 @@
       "jan_code": "4521329246956",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 120000
     },
     {
@@ -4867,408 +4877,8 @@
       "jan_code": "4521329190990",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 980000
-    },
-    {
-      "product_name": "30th CELEBRATION",
-      "site": "買取ルデヤ",
-      "price": 13500,
-      "jan_code": "4521329462424",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 13500
-    },
-    {
-      "product_name": "30th CELEBRATION プレミアムデッキセット",
-      "site": "買取ルデヤ",
-      "price": 8000,
-      "jan_code": "4521329462189",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8000
-    },
-    {
-      "product_name": "30th CELEBRATION FUTURISTIC BOX",
-      "site": "買取ルデヤ",
-      "price": 30000,
-      "jan_code": "4521329463872",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 30000
-    },
-    {
-      "product_name": "ストームエメラルダ",
-      "site": "買取ルデヤ",
-      "price": 6000,
-      "jan_code": "4521329462233",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6000
-    },
-    {
-      "product_name": "アビスアイ",
-      "site": "買取ルデヤ",
-      "price": 6000,
-      "jan_code": "4521329462127",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6000
-    },
-    {
-      "product_name": "ニンジャスピナー",
-      "site": "買取ルデヤ",
-      "price": 6000,
-      "jan_code": "4521329432786",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6000
-    },
-    {
-      "product_name": "ムニキスゼロ",
-      "site": "買取ルデヤ",
-      "price": 6500,
-      "jan_code": "4521329432274",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6500
-    },
-    {
-      "product_name": "MEGAドリームex",
-      "site": "買取ルデヤ",
-      "price": 8500,
-      "jan_code": "4521329431932",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "インフェルノX",
-      "site": "買取ルデヤ",
-      "price": 14000,
-      "jan_code": "4521329431529",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14000
-    },
-    {
-      "product_name": "メガブレイブ",
-      "site": "買取ルデヤ",
-      "price": 6000,
-      "jan_code": "4521329431161",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6000
-    },
-    {
-      "product_name": "メガシンフォニア",
-      "site": "買取ルデヤ",
-      "price": 6000,
-      "jan_code": "4521329431185",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 6000
-    },
-    {
-      "product_name": "ブラックボルト",
-      "site": "買取ルデヤ",
-      "price": 20000,
-      "jan_code": "4521329427768",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 20000
-    },
-    {
-      "product_name": "ホワイトフレア",
-      "site": "買取ルデヤ",
-      "price": 19000,
-      "jan_code": "4521329427782",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 19000
-    },
-    {
-      "product_name": "ロケット団の栄光",
-      "site": "買取ルデヤ",
-      "price": 19000,
-      "jan_code": "4521329374659",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 19000
-    },
-    {
-      "product_name": "熱風のアリーナ",
-      "site": "買取ルデヤ",
-      "price": 14500,
-      "jan_code": "4521329374758",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14500
-    },
-    {
-      "product_name": "バトルパートナーズ",
-      "site": "買取ルデヤ",
-      "price": 8000,
-      "jan_code": "4521329362649",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8000
-    },
-    {
-      "product_name": "テラスタルフェスex",
-      "site": "買取ルデヤ",
-      "price": 14000,
-      "jan_code": "4521329362342",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14000
-    },
-    {
-      "product_name": "超電ブレイカー",
-      "site": "買取ルデヤ",
-      "price": 20000,
-      "jan_code": "4521329361505",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 20000
-    },
-    {
-      "product_name": "楽園ドラゴーナ",
-      "site": "買取ルデヤ",
-      "price": 14500,
-      "jan_code": "4521329361352",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 14500
-    },
-    {
-      "product_name": "ステラミラクル",
-      "site": "買取ルデヤ",
-      "price": 10000,
-      "jan_code": "4521329361000",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "ナイトワンダラー",
-      "site": "買取ルデヤ",
-      "price": 10000,
-      "jan_code": "4521329362496",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "変幻の仮面",
-      "site": "買取ルデヤ",
-      "price": 10000,
-      "jan_code": "4521329362526",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "クリムゾンヘイズ",
-      "site": "買取ルデヤ",
-      "price": 10500,
-      "jan_code": "4521329361239",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10500
-    },
-    {
-      "product_name": "ワイルドフォース",
-      "site": "買取ルデヤ",
-      "price": 10000,
-      "jan_code": "4521329394831",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "サイバージャッジ",
-      "site": "買取ルデヤ",
-      "price": 9000,
-      "jan_code": "4521329394848",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
-    },
-    {
-      "product_name": "シャイニートレジャーex",
-      "site": "買取ルデヤ",
-      "price": 13000,
-      "jan_code": "4521329394824",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 13000
-    },
-    {
-      "product_name": "古代の咆哮",
-      "site": "買取ルデヤ",
-      "price": 10000,
-      "jan_code": "4521329394732",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 10000
-    },
-    {
-      "product_name": "未来の一閃",
-      "site": "買取ルデヤ",
-      "price": 9000,
-      "jan_code": "4521329394756",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
-    },
-    {
-      "product_name": "レイジングサーフ",
-      "site": "買取ルデヤ",
-      "price": 13000,
-      "jan_code": "4521329391397",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 13000
-    },
-    {
-      "product_name": "黒炎の支配者",
-      "site": "買取ルデヤ",
-      "price": 16000,
-      "jan_code": "4521329346014",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 16000
-    },
-    {
-      "product_name": "クレイバースト",
-      "site": "買取ルデヤ",
-      "price": 9500,
-      "jan_code": "4521329346182",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9500
-    },
-    {
-      "product_name": "スノーハザード",
-      "site": "買取ルデヤ",
-      "price": 9500,
-      "jan_code": "4521329346229",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9500
-    },
-    {
-      "product_name": "トリプレットビート",
-      "site": "買取ルデヤ",
-      "price": 16000,
-      "jan_code": "4521329346274",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 16000
-    },
-    {
-      "product_name": "スカーレットex",
-      "site": "買取ルデヤ",
-      "price": 12000,
-      "jan_code": "4521329373515",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 12000
-    },
-    {
-      "product_name": "バイオレットex",
-      "site": "買取ルデヤ",
-      "price": 9000,
-      "jan_code": "4521329373539",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 9000
-    },
-    {
-      "product_name": "VSTARユニバース",
-      "site": "買取ルデヤ",
-      "price": 21000,
-      "jan_code": "4521329373362",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 21000
-    },
-    {
-      "product_name": "25th ANNIVERSARY COLLECTION",
-      "site": "買取ルデヤ",
-      "price": 35000,
-      "jan_code": "4521329322568",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 35000
-    },
-    {
-      "product_name": "スペシャルBOXポケモンセンタートウホク",
-      "site": "買取ルデヤ",
-      "price": 8000,
-      "jan_code": "4521329431277",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8000
-    },
-    {
-      "product_name": "スペシャルBOXポケモンセンターヒロシマ",
-      "site": "買取ルデヤ",
-      "price": 8000,
-      "jan_code": "4521329427669",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8000
-    },
-    {
-      "product_name": "スペシャルBOXポケモンセンターフクオカ",
-      "site": "買取ルデヤ",
-      "price": 8000,
-      "jan_code": "4521329431536",
-      "condition_badge": null,
-      "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
-      "prev_price": 8000
     },
     {
       "product_name": "30th CELEBRATION",
@@ -5277,7 +4887,7 @@
       "jan_code": "4521329462424",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 3000
     },
     {
@@ -5287,8 +4897,408 @@
       "jan_code": "4521329374758",
       "condition_badge": null,
       "stale": false,
-      "fetched_at": "2026-12-01T12:01:04.655042+09:00",
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
       "prev_price": 17500
+    },
+    {
+      "product_name": "30th CELEBRATION",
+      "site": "買取ルデヤ",
+      "price": 13200,
+      "jan_code": "4521329462424",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 13500
+    },
+    {
+      "product_name": "30th CELEBRATION プレミアムデッキセット",
+      "site": "買取ルデヤ",
+      "price": 8000,
+      "jan_code": "4521329462189",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8000
+    },
+    {
+      "product_name": "30th CELEBRATION FUTURISTIC BOX",
+      "site": "買取ルデヤ",
+      "price": 35000,
+      "jan_code": "4521329463872",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 30000
+    },
+    {
+      "product_name": "ストームエメラルダ",
+      "site": "買取ルデヤ",
+      "price": 6000,
+      "jan_code": "4521329462233",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6000
+    },
+    {
+      "product_name": "アビスアイ",
+      "site": "買取ルデヤ",
+      "price": 6000,
+      "jan_code": "4521329462127",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6000
+    },
+    {
+      "product_name": "ニンジャスピナー",
+      "site": "買取ルデヤ",
+      "price": 6000,
+      "jan_code": "4521329432786",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6000
+    },
+    {
+      "product_name": "ムニキスゼロ",
+      "site": "買取ルデヤ",
+      "price": 6000,
+      "jan_code": "4521329432274",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6500
+    },
+    {
+      "product_name": "MEGAドリームex",
+      "site": "買取ルデヤ",
+      "price": 7800,
+      "jan_code": "4521329431932",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8500
+    },
+    {
+      "product_name": "インフェルノX",
+      "site": "買取ルデヤ",
+      "price": 11800,
+      "jan_code": "4521329431529",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14000
+    },
+    {
+      "product_name": "メガブレイブ",
+      "site": "買取ルデヤ",
+      "price": 6000,
+      "jan_code": "4521329431161",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6000
+    },
+    {
+      "product_name": "メガシンフォニア",
+      "site": "買取ルデヤ",
+      "price": 6000,
+      "jan_code": "4521329431185",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 6000
+    },
+    {
+      "product_name": "ブラックボルト",
+      "site": "買取ルデヤ",
+      "price": 17400,
+      "jan_code": "4521329427768",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20000
+    },
+    {
+      "product_name": "ホワイトフレア",
+      "site": "買取ルデヤ",
+      "price": 16200,
+      "jan_code": "4521329427782",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 19000
+    },
+    {
+      "product_name": "ロケット団の栄光",
+      "site": "買取ルデヤ",
+      "price": 16600,
+      "jan_code": "4521329374659",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 19000
+    },
+    {
+      "product_name": "熱風のアリーナ",
+      "site": "買取ルデヤ",
+      "price": 13000,
+      "jan_code": "4521329374758",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14500
+    },
+    {
+      "product_name": "バトルパートナーズ",
+      "site": "買取ルデヤ",
+      "price": 6400,
+      "jan_code": "4521329362649",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8000
+    },
+    {
+      "product_name": "テラスタルフェスex",
+      "site": "買取ルデヤ",
+      "price": 12700,
+      "jan_code": "4521329362342",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14000
+    },
+    {
+      "product_name": "超電ブレイカー",
+      "site": "買取ルデヤ",
+      "price": 20000,
+      "jan_code": "4521329361505",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 20000
+    },
+    {
+      "product_name": "楽園ドラゴーナ",
+      "site": "買取ルデヤ",
+      "price": 14500,
+      "jan_code": "4521329361352",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 14500
+    },
+    {
+      "product_name": "ステラミラクル",
+      "site": "買取ルデヤ",
+      "price": 8500,
+      "jan_code": "4521329361000",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10000
+    },
+    {
+      "product_name": "ナイトワンダラー",
+      "site": "買取ルデヤ",
+      "price": 8300,
+      "jan_code": "4521329362496",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10000
+    },
+    {
+      "product_name": "変幻の仮面",
+      "site": "買取ルデヤ",
+      "price": 8300,
+      "jan_code": "4521329362526",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10000
+    },
+    {
+      "product_name": "クリムゾンヘイズ",
+      "site": "買取ルデヤ",
+      "price": 8500,
+      "jan_code": "4521329361239",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10500
+    },
+    {
+      "product_name": "ワイルドフォース",
+      "site": "買取ルデヤ",
+      "price": 8200,
+      "jan_code": "4521329394831",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10000
+    },
+    {
+      "product_name": "サイバージャッジ",
+      "site": "買取ルデヤ",
+      "price": 7300,
+      "jan_code": "4521329394848",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
+    },
+    {
+      "product_name": "シャイニートレジャーex",
+      "site": "買取ルデヤ",
+      "price": 11000,
+      "jan_code": "4521329394824",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 13000
+    },
+    {
+      "product_name": "古代の咆哮",
+      "site": "買取ルデヤ",
+      "price": 6800,
+      "jan_code": "4521329394732",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 10000
+    },
+    {
+      "product_name": "未来の一閃",
+      "site": "買取ルデヤ",
+      "price": 6400,
+      "jan_code": "4521329394756",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
+    },
+    {
+      "product_name": "レイジングサーフ",
+      "site": "買取ルデヤ",
+      "price": 9400,
+      "jan_code": "4521329391397",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 13000
+    },
+    {
+      "product_name": "黒炎の支配者",
+      "site": "買取ルデヤ",
+      "price": 13000,
+      "jan_code": "4521329346014",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 16000
+    },
+    {
+      "product_name": "クレイバースト",
+      "site": "買取ルデヤ",
+      "price": 6700,
+      "jan_code": "4521329346182",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
+    },
+    {
+      "product_name": "スノーハザード",
+      "site": "買取ルデヤ",
+      "price": 6800,
+      "jan_code": "4521329346229",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9500
+    },
+    {
+      "product_name": "トリプレットビート",
+      "site": "買取ルデヤ",
+      "price": 13000,
+      "jan_code": "4521329346274",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 16000
+    },
+    {
+      "product_name": "スカーレットex",
+      "site": "買取ルデヤ",
+      "price": 9500,
+      "jan_code": "4521329373515",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 12000
+    },
+    {
+      "product_name": "バイオレットex",
+      "site": "買取ルデヤ",
+      "price": 6400,
+      "jan_code": "4521329373539",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 9000
+    },
+    {
+      "product_name": "VSTARユニバース",
+      "site": "買取ルデヤ",
+      "price": 20800,
+      "jan_code": "4521329373362",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 21000
+    },
+    {
+      "product_name": "25th ANNIVERSARY COLLECTION",
+      "site": "買取ルデヤ",
+      "price": 35000,
+      "jan_code": "4521329322568",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 35000
+    },
+    {
+      "product_name": "スペシャルBOXポケモンセンタートウホク",
+      "site": "買取ルデヤ",
+      "price": 7000,
+      "jan_code": "4521329431277",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8000
+    },
+    {
+      "product_name": "スペシャルBOXポケモンセンターヒロシマ",
+      "site": "買取ルデヤ",
+      "price": 7500,
+      "jan_code": "4521329427669",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8000
+    },
+    {
+      "product_name": "スペシャルBOXポケモンセンターフクオカ",
+      "site": "買取ルデヤ",
+      "price": 6500,
+      "jan_code": "4521329431536",
+      "condition_badge": null,
+      "stale": false,
+      "fetched_at": "2026-12-01T13:01:02.549223+09:00",
+      "prev_price": 8000
     }
   ],
   "historical_observations": [
@@ -6368,42 +6378,6 @@
       "condition_badge": null,
       "stale": true,
       "fetched_at": "2026-11-07T18:00:57.773132+09:00",
-      "prev_price": null,
-      "stale_reason": "更新失敗",
-      "diff_from_prev": null
-    },
-    {
-      "product_name": "スターバース",
-      "site": "Runto買取",
-      "price": 20500,
-      "jan_code": "4521329323077",
-      "condition_badge": null,
-      "stale": true,
-      "fetched_at": "2026-12-01T10:01:08.734763+09:00",
-      "prev_price": null,
-      "stale_reason": "更新失敗",
-      "diff_from_prev": null
-    },
-    {
-      "product_name": "ダークファンタズマ",
-      "site": "Runto買取",
-      "price": 20500,
-      "jan_code": "4521329365862",
-      "condition_badge": null,
-      "stale": true,
-      "fetched_at": "2026-12-01T05:01:01.602490+09:00",
-      "prev_price": null,
-      "stale_reason": "更新失敗",
-      "diff_from_prev": null
-    },
-    {
-      "product_name": "仰天のボルテッカー",
-      "site": "Runto買取",
-      "price": 47000,
-      "jan_code": "4521329290133",
-      "condition_badge": null,
-      "stale": true,
-      "fetched_at": "2026-12-01T00:01:01.823650+09:00",
       "prev_price": null,
       "stale_reason": "更新失敗",
       "diff_from_prev": null
